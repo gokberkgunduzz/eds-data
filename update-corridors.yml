@@ -1,0 +1,23 @@
+name: Update OHTS Corridors
+
+on:
+  schedule:
+    - cron: '0 2 * * 1'  # Every Monday at 02:00 UTC
+  workflow_dispatch:       # Allow manual trigger
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch corridors from API
+        run: python3 fetch_corridors.py
+
+      - name: Commit updated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add corridors.json
+          git diff --staged --quiet || git commit -m "chore: update OHTS corridors data [$(date -u +%Y-%m-%d)]"
+          git push

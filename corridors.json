@@ -1,0 +1,5970 @@
+[
+  {
+    "id": 1225,
+    "name": "Afyonkarahisar Merkez- Afyonkarahisar Çay",
+    "province": "AFYONKARAHİSAR",
+    "district": "ÇAY",
+    "speedLimit": 110,
+    "lengthKm": 36,
+    "entry": {
+      "lat": 38.714185,
+      "lng": 30.608753
+    },
+    "exit": {
+      "lat": 38.592387,
+      "lng": 30.974876
+    }
+  },
+  {
+    "id": 1231,
+    "name": "Konya Akşehir- Afyonkarahisar Çay",
+    "province": "AFYONKARAHİSAR",
+    "district": "ÇAY",
+    "speedLimit": 110,
+    "lengthKm": 38,
+    "entry": {
+      "lat": 38.396753,
+      "lng": 31.377003
+    },
+    "exit": {
+      "lat": 38.591621,
+      "lng": 31.04824
+    }
+  },
+  {
+    "id": 1232,
+    "name": "Afyonkarahisar Çay- Afyonkarahisar Merkez",
+    "province": "AFYONKARAHİSAR",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 36,
+    "entry": {
+      "lat": 38.592277,
+      "lng": 30.974938
+    },
+    "exit": {
+      "lat": 38.714002,
+      "lng": 30.608663
+    }
+  },
+  {
+    "id": 1233,
+    "name": "Eskişehir Sivrihisar- Afyonkarahisar Merkez",
+    "province": "AFYONKARAHİSAR",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 113,
+    "entry": {
+      "lat": 39.439408,
+      "lng": 31.520671
+    },
+    "exit": {
+      "lat": 38.795971,
+      "lng": 30.617923
+    }
+  },
+  {
+    "id": 1234,
+    "name": "Eskişehir Sivrihisar- Afyonkarahisar Merkez",
+    "province": "AFYONKARAHİSAR",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 127,
+    "entry": {
+      "lat": 38.795971,
+      "lng": 30.617923
+    },
+    "exit": {
+      "lat": 39.532282,
+      "lng": 31.633348
+    }
+  },
+  {
+    "id": 1235,
+    "name": "Afyonkarahisar Sandıklı- Afyonkarahisar Sandıklı",
+    "province": "AFYONKARAHİSAR",
+    "district": "SANDIKLI",
+    "speedLimit": 110,
+    "lengthKm": 7,
+    "entry": {
+      "lat": 38.48352,
+      "lng": 30.247169
+    },
+    "exit": {
+      "lat": 38.432195,
+      "lng": 30.24648
+    }
+  },
+  {
+    "id": 1236,
+    "name": "Afyonkarahisar Sandıklı- Afyonkarahisar Sandıklı",
+    "province": "AFYONKARAHİSAR",
+    "district": "SANDIKLI",
+    "speedLimit": 110,
+    "lengthKm": 7,
+    "entry": {
+      "lat": 38.432112,
+      "lng": 30.246664
+    },
+    "exit": {
+      "lat": 38.483621,
+      "lng": 30.247456
+    }
+  },
+  {
+    "id": 1237,
+    "name": "Afyonkarahisar Dazkırı-Afyonkarahisar Sandıklı",
+    "province": "AFYONKARAHİSAR",
+    "district": "SANDIKLI",
+    "speedLimit": 110,
+    "lengthKm": 74,
+    "entry": {
+      "lat": 37.931582,
+      "lng": 29.876157
+    },
+    "exit": {
+      "lat": 38.483621,
+      "lng": 30.247456
+    }
+  },
+  {
+    "id": 1238,
+    "name": "Isparta Keçiborlu- Afyonkarahisar Sandıklı",
+    "province": "AFYONKARAHİSAR",
+    "district": "SANDIKLI",
+    "speedLimit": 110,
+    "lengthKm": 58,
+    "entry": {
+      "lat": 37.961882,
+      "lng": 30.29961
+    },
+    "exit": {
+      "lat": 38.483621,
+      "lng": 30.247456
+    }
+  },
+  {
+    "id": 1239,
+    "name": "Afyonkarahisar Sandıklı- Afyonkarahisar Dazkırı",
+    "province": "AFYONKARAHİSAR",
+    "district": "DAZKIRI",
+    "speedLimit": 110,
+    "lengthKm": 74,
+    "entry": {
+      "lat": 38.432195,
+      "lng": 30.24648
+    },
+    "exit": {
+      "lat": 37.93166,
+      "lng": 29.876003
+    }
+  },
+  {
+    "id": 1240,
+    "name": "Denizli Çardak – Afyonkarahisar Dazkırı",
+    "province": "AFYONKARAHİSAR",
+    "district": "DAZKIRI",
+    "speedLimit": 110,
+    "lengthKm": 17,
+    "entry": {
+      "lat": 37.822921,
+      "lng": 29.702316
+    },
+    "exit": {
+      "lat": 37.90941,
+      "lng": 29.859237
+    }
+  },
+  {
+    "id": 1245,
+    "name": "Aksaray Sultanhanı-Aksaray Merkez",
+    "province": "AKSARAY",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 35,
+    "entry": {
+      "lat": 38.252195,
+      "lng": 33.566829
+    },
+    "exit": {
+      "lat": 38.341011,
+      "lng": 33.946427
+    }
+  },
+  {
+    "id": 1246,
+    "name": "Nevşehir Merkez-Aksaray Merkez",
+    "province": "AKSARAY",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 61,
+    "entry": {
+      "lat": 38.579265,
+      "lng": 34.661163
+    },
+    "exit": {
+      "lat": 38.402647,
+      "lng": 34.024365
+    }
+  },
+  {
+    "id": 1247,
+    "name": "Konya Merkez -Aksaray Sultanhanı",
+    "province": "AKSARAY",
+    "district": "SULTANHANI",
+    "speedLimit": 110,
+    "lengthKm": 84,
+    "entry": {
+      "lat": 37.965567,
+      "lng": 32.657767
+    },
+    "exit": {
+      "lat": 38.249737,
+      "lng": 33.52426
+    }
+  },
+  {
+    "id": 1248,
+    "name": "Aksaray Merkez-Aksaray Sultanhanı",
+    "province": "AKSARAY",
+    "district": "SULTANHANI",
+    "speedLimit": 110,
+    "lengthKm": 35,
+    "entry": {
+      "lat": 38.341135,
+      "lng": 33.946291
+    },
+    "exit": {
+      "lat": 38.252324,
+      "lng": 33.566858
+    }
+  },
+  {
+    "id": 1260,
+    "name": "Afyonkarahisar Merkez - Ankara Merkez",
+    "province": "ANKARA",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 226,
+    "entry": {
+      "lat": 38.795855,
+      "lng": 30.617923
+    },
+    "exit": {
+      "lat": 39.858676,
+      "lng": 32.617571
+    }
+  },
+  {
+    "id": 1261,
+    "name": "Eskişehir Sivrihisar – Ankara Merkez",
+    "province": "ANKARA",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 114,
+    "entry": {
+      "lat": 39.439408,
+      "lng": 31.520671
+    },
+    "exit": {
+      "lat": 39.858817,
+      "lng": 32.617465
+    }
+  },
+  {
+    "id": 1265,
+    "name": "Hasanoğlan- Karayolu Denetim İstasyonu önü",
+    "province": "ANKARA",
+    "district": "ELMADAĞ",
+    "speedLimit": 110,
+    "lengthKm": 17,
+    "entry": {
+      "lat": 39.967136,
+      "lng": 33.134559
+    },
+    "exit": {
+      "lat": 39.943216,
+      "lng": 33.294249
+    }
+  },
+  {
+    "id": 1266,
+    "name": "Karayolu Denetim İstasyonu Önü- Hasanoğlan",
+    "province": "ANKARA",
+    "district": "ELMADAĞ",
+    "speedLimit": 110,
+    "lengthKm": 17,
+    "entry": {
+      "lat": 39.943342,
+      "lng": 33.294093
+    },
+    "exit": {
+      "lat": 39.967285,
+      "lng": 33.134612
+    }
+  },
+  {
+    "id": 1273,
+    "name": "Antalya Gazipaşa- Antalya Alanya",
+    "province": "ANTALYA",
+    "district": "ALANYA",
+    "speedLimit": 110,
+    "lengthKm": 34,
+    "entry": {
+      "lat": 36.291486,
+      "lng": 32.290787
+    },
+    "exit": {
+      "lat": 36.523136,
+      "lng": 32.0539
+    }
+  },
+  {
+    "id": 1274,
+    "name": "Antalya Manavgat - Antalya Alanya",
+    "province": "ANTALYA",
+    "district": "ALANYA",
+    "speedLimit": 110,
+    "lengthKm": 50,
+    "entry": {
+      "lat": 36.77337,
+      "lng": 31.484125
+    },
+    "exit": {
+      "lat": 36.560059,
+      "lng": 31.951828
+    }
+  },
+  {
+    "id": 1275,
+    "name": "Antalya Alanya - Antalya Gazipaşa",
+    "province": "ANTALYA",
+    "district": "GAZİPAŞA",
+    "speedLimit": 110,
+    "lengthKm": 34,
+    "entry": {
+      "lat": 36.522975,
+      "lng": 32.053774
+    },
+    "exit": {
+      "lat": 36.291337,
+      "lng": 32.290646
+    }
+  },
+  {
+    "id": 1281,
+    "name": "Antalya Alanya-Antalya Manavgat  ",
+    "province": "ANTALYA",
+    "district": "MANAVGAT",
+    "speedLimit": 110,
+    "lengthKm": 50,
+    "entry": {
+      "lat": 36.560259,
+      "lng": 31.95186
+    },
+    "exit": {
+      "lat": 36.773579,
+      "lng": 31.484364
+    }
+  },
+  {
+    "id": 1282,
+    "name": "Antalya Manavgat - Antalya Manavgat",
+    "province": "ANTALYA",
+    "district": "MANAVGAT",
+    "speedLimit": 110,
+    "lengthKm": 9,
+    "entry": {
+      "lat": 36.773579,
+      "lng": 31.484364
+    },
+    "exit": {
+      "lat": 36.801285,
+      "lng": 31.400307
+    }
+  },
+  {
+    "id": 1283,
+    "name": "Antalya Manavgat - Antalya Manavgat",
+    "province": "ANTALYA",
+    "district": "MANAVGAT",
+    "speedLimit": 110,
+    "lengthKm": 9,
+    "entry": {
+      "lat": 36.801113,
+      "lng": 31.400168
+    },
+    "exit": {
+      "lat": 36.773368,
+      "lng": 31.484156
+    }
+  },
+  {
+    "id": 1284,
+    "name": "Antalya Serik - Antalya Merkez",
+    "province": "ANTALYA",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 13,
+    "entry": {
+      "lat": 36.919317,
+      "lng": 31.049622
+    },
+    "exit": {
+      "lat": 36.942545,
+      "lng": 30.902314
+    }
+  },
+  {
+    "id": 1286,
+    "name": "Antalya Merkez - Antalya Serik",
+    "province": "ANTALYA",
+    "district": "SERİK",
+    "speedLimit": 110,
+    "lengthKm": 13,
+    "entry": {
+      "lat": 36.942383,
+      "lng": 30.90233
+    },
+    "exit": {
+      "lat": 36.919167,
+      "lng": 31.049552
+    }
+  },
+  {
+    "id": 1287,
+    "name": "Rize Fındıklı / Artvin Arhavi",
+    "province": "ARTVİN",
+    "district": "ARHAVİ",
+    "speedLimit": 110,
+    "lengthKm": 17,
+    "entry": {
+      "lat": 41.288003,
+      "lng": 41.180855
+    },
+    "exit": {
+      "lat": 41.369303,
+      "lng": 41.337738
+    }
+  },
+  {
+    "id": 1304,
+    "name": "Zonguldak Merkez / Bartın Merkez",
+    "province": "BARTIN",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 78,
+    "entry": {
+      "lat": 41.442953,
+      "lng": 31.831284
+    },
+    "exit": {
+      "lat": 41.614812,
+      "lng": 32.323435
+    }
+  },
+  {
+    "id": 1307,
+    "name": "Bingöl Solhan- Bingöl Merkez",
+    "province": "BİNGÖL",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 42,
+    "entry": {
+      "lat": 38.953845,
+      "lng": 41.016315
+    },
+    "exit": {
+      "lat": 38.913027,
+      "lng": 40.591644
+    }
+  },
+  {
+    "id": 1309,
+    "name": "Bingöl Merkez-Bingöl Solhan",
+    "province": "BİNGÖL",
+    "district": "SOLHAN",
+    "speedLimit": 110,
+    "lengthKm": 42,
+    "entry": {
+      "lat": 38.912897,
+      "lng": 40.591662
+    },
+    "exit": {
+      "lat": 38.95373,
+      "lng": 41.016308
+    }
+  },
+  {
+    "id": 1310,
+    "name": "Muş Merkez- Bingöl Solhan",
+    "province": "BİNGÖL",
+    "district": "SOLHAN",
+    "speedLimit": 110,
+    "lengthKm": 50,
+    "entry": {
+      "lat": 38.795536,
+      "lng": 41.49721
+    },
+    "exit": {
+      "lat": 38.968566,
+      "lng": 41.065555
+    }
+  },
+  {
+    "id": 1317,
+    "name": "Bitlis Tatvan- Bitlis Tatvan",
+    "province": "BİTLİS",
+    "district": "TATVAN",
+    "speedLimit": 82,
+    "lengthKm": 11,
+    "entry": {
+      "lat": 38.51806,
+      "lng": 42.251279
+    },
+    "exit": {
+      "lat": 38.459987,
+      "lng": 42.316384
+    }
+  },
+  {
+    "id": 1318,
+    "name": "Bitlis Tatvan- Bitlis Tatvan",
+    "province": "BİTLİS",
+    "district": "TATVAN",
+    "speedLimit": 82,
+    "lengthKm": 11,
+    "entry": {
+      "lat": 38.459973,
+      "lng": 42.316543
+    },
+    "exit": {
+      "lat": 38.518126,
+      "lng": 42.251267
+    }
+  },
+  {
+    "id": 1322,
+    "name": "Bitlis Merkez-Bitlis Tatvan",
+    "province": "BİTLİS",
+    "district": "TATVAN",
+    "speedLimit": 110,
+    "lengthKm": 7,
+    "entry": {
+      "lat": 38.488098,
+      "lng": 42.183554
+    },
+    "exit": {
+      "lat": 38.518047,
+      "lng": 42.251349
+    }
+  },
+  {
+    "id": 1323,
+    "name": "Bitlis Güroymak-Bitlis Tatvan",
+    "province": "BİTLİS",
+    "district": "TATVAN",
+    "speedLimit": 110,
+    "lengthKm": 21,
+    "entry": {
+      "lat": 38.568546,
+      "lng": 42.064603
+    },
+    "exit": {
+      "lat": 38.518047,
+      "lng": 42.251349
+    }
+  },
+  {
+    "id": 1328,
+    "name": "Bitlis Tatvan-Bitlis Merkez",
+    "province": "BİTLİS",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 7,
+    "entry": {
+      "lat": 38.518047,
+      "lng": 42.251349
+    },
+    "exit": {
+      "lat": 38.488103,
+      "lng": 42.183587
+    }
+  },
+  {
+    "id": 1329,
+    "name": "Bitlis Güroymak-Bitlis Merkez",
+    "province": "BİTLİS",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 14,
+    "entry": {
+      "lat": 38.568546,
+      "lng": 42.064603
+    },
+    "exit": {
+      "lat": 38.488302,
+      "lng": 42.183482
+    }
+  },
+  {
+    "id": 1330,
+    "name": "Muş Merkez- Bitlis Güroymak",
+    "province": "BİTLİS",
+    "district": "GÜROYMAK",
+    "speedLimit": 110,
+    "lengthKm": 45,
+    "entry": {
+      "lat": 38.741521,
+      "lng": 41.532302
+    },
+    "exit": {
+      "lat": 38.589951,
+      "lng": 41.99087
+    }
+  },
+  {
+    "id": 1331,
+    "name": "Bitlis Tatvan- Bitlis Güroymak",
+    "province": "BİTLİS",
+    "district": "GÜROYMAK",
+    "speedLimit": 110,
+    "lengthKm": 21,
+    "entry": {
+      "lat": 38.518148,
+      "lng": 42.251286
+    },
+    "exit": {
+      "lat": 38.568663,
+      "lng": 42.064564
+    }
+  },
+  {
+    "id": 1332,
+    "name": "Bitlis Merkez- Bitlis Güroymak",
+    "province": "BİTLİS",
+    "district": "GÜROYMAK",
+    "speedLimit": 110,
+    "lengthKm": 14,
+    "entry": {
+      "lat": 38.488118,
+      "lng": 42.183616
+    },
+    "exit": {
+      "lat": 38.568642,
+      "lng": 42.064528
+    }
+  },
+  {
+    "id": 1338,
+    "name": "Zonguldak Devrek / Bolu Mengen",
+    "province": "BOLU",
+    "district": "MENGEN",
+    "speedLimit": 110,
+    "lengthKm": 34,
+    "entry": {
+      "lat": 41.207949,
+      "lng": 31.953951
+    },
+    "exit": {
+      "lat": 40.949198,
+      "lng": 32.081088
+    }
+  },
+  {
+    "id": 1340,
+    "name": "Bolu Mengen / Bolu Yeniçağa",
+    "province": "BOLU",
+    "district": "YENİÇAĞA",
+    "speedLimit": 110,
+    "lengthKm": 23,
+    "entry": {
+      "lat": 40.928688,
+      "lng": 32.07111
+    },
+    "exit": {
+      "lat": 40.772611,
+      "lng": 32.018808
+    }
+  },
+  {
+    "id": 1348,
+    "name": "Kütahya Tavşanlı / Bursa Harmancık",
+    "province": "BURSA",
+    "district": "HARMANCIK",
+    "speedLimit": 110,
+    "lengthKm": 30,
+    "entry": {
+      "lat": 39.557469,
+      "lng": 29.46449
+    },
+    "exit": {
+      "lat": 39.685932,
+      "lng": 29.174815
+    }
+  },
+  {
+    "id": 1357,
+    "name": "Burdur Çeltikçi / Burdur Merkez",
+    "province": "BURDUR",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 29,
+    "entry": {
+      "lat": 37.537065,
+      "lng": 30.479165
+    },
+    "exit": {
+      "lat": 37.70896,
+      "lng": 30.298404
+    }
+  },
+  {
+    "id": 1358,
+    "name": "Burdur Merkez / Burdur Çeltikçi",
+    "province": "BURDUR",
+    "district": "ÇELTİKÇİ",
+    "speedLimit": 110,
+    "lengthKm": 28,
+    "entry": {
+      "lat": 37.708767,
+      "lng": 30.298411
+    },
+    "exit": {
+      "lat": 37.537016,
+      "lng": 30.479017
+    }
+  },
+  {
+    "id": 1359,
+    "name": "Burdur Bucak / Burdur Çeltikçi",
+    "province": "BURDUR",
+    "district": "ÇELTİKÇİ",
+    "speedLimit": 110,
+    "lengthKm": 7,
+    "entry": {
+      "lat": 37.476915,
+      "lng": 30.565289
+    },
+    "exit": {
+      "lat": 37.519847,
+      "lng": 30.52173
+    }
+  },
+  {
+    "id": 1360,
+    "name": "Burdur Çeltikçi / Burdur Bucak",
+    "province": "BURDUR",
+    "district": "BUCAK",
+    "speedLimit": 110,
+    "lengthKm": 7,
+    "entry": {
+      "lat": 37.476952,
+      "lng": 30.565121
+    },
+    "exit": {
+      "lat": 37.519712,
+      "lng": 30.521637
+    }
+  },
+  {
+    "id": 1364,
+    "name": "Çanakkale Ezine / Çanakkale Merkez",
+    "province": "ÇANAKKALE",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 35,
+    "entry": {
+      "lat": 39.81153,
+      "lng": 26.33275
+    },
+    "exit": {
+      "lat": 40.087311,
+      "lng": 26.392045
+    }
+  },
+  {
+    "id": 1367,
+    "name": "Çanakkale Merkez / Çanakkale Ezine",
+    "province": "ÇANAKKALE",
+    "district": "EZİNE",
+    "speedLimit": 110,
+    "lengthKm": 35,
+    "entry": {
+      "lat": 40.087408,
+      "lng": 26.391904
+    },
+    "exit": {
+      "lat": 39.81155,
+      "lng": 26.332556
+    }
+  },
+  {
+    "id": 1369,
+    "name": "Çankırı Ilgaz (Samsun Yolu) – Çankırı Ilgaz (Kastamonu Yolu)",
+    "province": "ÇANKIRI",
+    "district": "ILGAZ",
+    "speedLimit": 110,
+    "lengthKm": 4,
+    "entry": {
+      "lat": 40.903427,
+      "lng": 33.660355
+    },
+    "exit": {
+      "lat": 40.930708,
+      "lng": 33.651564
+    }
+  },
+  {
+    "id": 1370,
+    "name": "Çankırı Ilgaz (Kastamonu Yolu) – Çankırı Ilgaz (Samsun Yolu)",
+    "province": "ÇANKIRI",
+    "district": "ILGAZ",
+    "speedLimit": 110,
+    "lengthKm": 4,
+    "entry": {
+      "lat": 40.930767,
+      "lng": 33.651389
+    },
+    "exit": {
+      "lat": 40.903311,
+      "lng": 33.660252
+    }
+  },
+  {
+    "id": 1372,
+    "name": "Çorum Merkez – Çorum Merkez",
+    "province": "ÇORUM",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 11,
+    "entry": {
+      "lat": 40.570124,
+      "lng": 34.989001
+    },
+    "exit": {
+      "lat": 40.50902,
+      "lng": 34.910933
+    }
+  },
+  {
+    "id": 1373,
+    "name": "Çorum Merkez – Çorum Merkez",
+    "province": "ÇORUM",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 11,
+    "entry": {
+      "lat": 40.508997,
+      "lng": 34.911222
+    },
+    "exit": {
+      "lat": 40.569949,
+      "lng": 34.989015
+    }
+  },
+  {
+    "id": 1374,
+    "name": "Çorum Sungurlu – Çorum Merkez",
+    "province": "ÇORUM",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 61,
+    "entry": {
+      "lat": 40.177346,
+      "lng": 34.422134
+    },
+    "exit": {
+      "lat": 40.508973,
+      "lng": 34.911189
+    }
+  },
+  {
+    "id": 1375,
+    "name": "Çorum Merkez - Çorum Sungurlu",
+    "province": "ÇORUM",
+    "district": "SUNGURLU",
+    "speedLimit": 110,
+    "lengthKm": 61,
+    "entry": {
+      "lat": 40.508955,
+      "lng": 34.910932
+    },
+    "exit": {
+      "lat": 40.177433,
+      "lng": 34.42213
+    }
+  },
+  {
+    "id": 1376,
+    "name": "Çorum Sungurlu- Çorum Sungurlu",
+    "province": "ÇORUM",
+    "district": "SUNGURLU",
+    "speedLimit": 82,
+    "lengthKm": 6,
+    "entry": {
+      "lat": 40.158172,
+      "lng": 34.35803
+    },
+    "exit": {
+      "lat": 40.177346,
+      "lng": 34.422134
+    }
+  },
+  {
+    "id": 1377,
+    "name": "Çorum Sungurlu- Çorum Sungurlu",
+    "province": "ÇORUM",
+    "district": "SUNGURLU",
+    "speedLimit": 82,
+    "lengthKm": 6,
+    "entry": {
+      "lat": 40.177434,
+      "lng": 34.422141
+    },
+    "exit": {
+      "lat": 40.158299,
+      "lng": 34.358003
+    }
+  },
+  {
+    "id": 1378,
+    "name": "Kırıkkale Delice- Çorum Sungurlu",
+    "province": "ÇORUM",
+    "district": "SUNGURLU",
+    "speedLimit": 110,
+    "lengthKm": 40,
+    "entry": {
+      "lat": 39.952025,
+      "lng": 34.041546
+    },
+    "exit": {
+      "lat": 40.158159,
+      "lng": 34.358025
+    }
+  },
+  {
+    "id": 1386,
+    "name": "Denizli Bozkurt – Denizli Merkez ",
+    "province": "DENİZLİ",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 30,
+    "entry": {
+      "lat": 37.829368,
+      "lng": 29.58915
+    },
+    "exit": {
+      "lat": 37.815568,
+      "lng": 29.263573
+    }
+  },
+  {
+    "id": 1389,
+    "name": "Denizli Serinhisar – Denizli Acıpayam",
+    "province": "DENİZLİ",
+    "district": "ACIPAYAM",
+    "speedLimit": 110,
+    "lengthKm": 22,
+    "entry": {
+      "lat": 37.594458,
+      "lng": 29.268231
+    },
+    "exit": {
+      "lat": 37.416754,
+      "lng": 29.364231
+    }
+  },
+  {
+    "id": 1390,
+    "name": "Denizli Acıpayam – Denizli Serinhisar ",
+    "province": "DENİZLİ",
+    "district": "SERİNHİSAR",
+    "speedLimit": 110,
+    "lengthKm": 22,
+    "entry": {
+      "lat": 37.416764,
+      "lng": 29.364236
+    },
+    "exit": {
+      "lat": 37.594376,
+      "lng": 29.26837
+    }
+  },
+  {
+    "id": 1391,
+    "name": "Denizli Tavas – Denizli Serinhisar ",
+    "province": "DENİZLİ",
+    "district": "SERİNHİSAR",
+    "speedLimit": 110,
+    "lengthKm": 22,
+    "entry": {
+      "lat": 37.57625,
+      "lng": 29.086905
+    },
+    "exit": {
+      "lat": 37.594437,
+      "lng": 29.268225
+    }
+  },
+  {
+    "id": 1393,
+    "name": "Denizli Serinhisar – Denizli Tavas ",
+    "province": "DENİZLİ",
+    "district": "TAVAS",
+    "speedLimit": 110,
+    "lengthKm": 22,
+    "entry": {
+      "lat": 37.594376,
+      "lng": 29.26837
+    },
+    "exit": {
+      "lat": 37.576325,
+      "lng": 29.086714
+    }
+  },
+  {
+    "id": 1395,
+    "name": "Denizli Kale – Denizli Tavas ",
+    "province": "DENİZLİ",
+    "district": "TAVAS",
+    "speedLimit": 110,
+    "lengthKm": 27,
+    "entry": {
+      "lat": 37.415653,
+      "lng": 28.834935
+    },
+    "exit": {
+      "lat": 37.558588,
+      "lng": 29.058088
+    }
+  },
+  {
+    "id": 1396,
+    "name": "Denizli Tavas – Denizli Kale ",
+    "province": "DENİZLİ",
+    "district": "KALE",
+    "speedLimit": 110,
+    "lengthKm": 27,
+    "entry": {
+      "lat": 37.558663,
+      "lng": 29.057978
+    },
+    "exit": {
+      "lat": 37.41581,
+      "lng": 28.834904
+    }
+  },
+  {
+    "id": 1397,
+    "name": "Muğla Merkez- Denizli Kale ",
+    "province": "DENİZLİ",
+    "district": "KALE",
+    "speedLimit": 110,
+    "lengthKm": 60,
+    "entry": {
+      "lat": 37.182365,
+      "lng": 28.446325
+    },
+    "exit": {
+      "lat": 37.41581,
+      "lng": 28.834904
+    }
+  },
+  {
+    "id": 1398,
+    "name": "Denizli Merkez – Denizli Bozkurt ",
+    "province": "DENİZLİ",
+    "district": "BOZKURT",
+    "speedLimit": 110,
+    "lengthKm": 29,
+    "entry": {
+      "lat": 37.815451,
+      "lng": 29.263649
+    },
+    "exit": {
+      "lat": 37.829368,
+      "lng": 29.58915
+    }
+  },
+  {
+    "id": 1399,
+    "name": "Denizli Çardak – Denizli Bozkurt ",
+    "province": "DENİZLİ",
+    "district": "BOZKURT",
+    "speedLimit": 110,
+    "lengthKm": 10,
+    "entry": {
+      "lat": 37.823074,
+      "lng": 29.702286
+    },
+    "exit": {
+      "lat": 37.829368,
+      "lng": 29.58915
+    }
+  },
+  {
+    "id": 1400,
+    "name": "Denizli Bozkurt – Denizli Çardak ",
+    "province": "DENİZLİ",
+    "district": "ÇARDAK",
+    "speedLimit": 110,
+    "lengthKm": 10,
+    "entry": {
+      "lat": 37.828855,
+      "lng": 29.588691
+    },
+    "exit": {
+      "lat": 37.822921,
+      "lng": 29.702316
+    }
+  },
+  {
+    "id": 1401,
+    "name": "Afyonkarahisar Dazkırı – Denizli Çardak",
+    "province": "DENİZLİ",
+    "district": "ÇARDAK",
+    "speedLimit": 110,
+    "lengthKm": 18,
+    "entry": {
+      "lat": 37.909478,
+      "lng": 29.859053
+    },
+    "exit": {
+      "lat": 37.823074,
+      "lng": 29.702286
+    }
+  },
+  {
+    "id": 1402,
+    "name": "Şanlıurfa Siverek / Diyarbakır Merkez",
+    "province": "DİYARBAKIR",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 69,
+    "entry": {
+      "lat": 37.749554,
+      "lng": 39.35668
+    },
+    "exit": {
+      "lat": 37.912225,
+      "lng": 40.095309
+    }
+  },
+  {
+    "id": 1403,
+    "name": "Diyarbakır Çınar / Diyarbakır Merkez",
+    "province": "DİYARBAKIR",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 17,
+    "entry": {
+      "lat": 37.73404,
+      "lng": 40.404943
+    },
+    "exit": {
+      "lat": 37.832861,
+      "lng": 40.262155
+    }
+  },
+  {
+    "id": 1412,
+    "name": "Mardin Merkez / Diyarbakır Çınar",
+    "province": "DİYARBAKIR",
+    "district": "ÇINAR",
+    "speedLimit": 110,
+    "lengthKm": 51,
+    "entry": {
+      "lat": 37.340578,
+      "lng": 40.683393
+    },
+    "exit": {
+      "lat": 37.704979,
+      "lng": 40.431737
+    }
+  },
+  {
+    "id": 1413,
+    "name": "Diyarbakır  Merkez / Diyarbakır Çınar",
+    "province": "DİYARBAKIR",
+    "district": "ÇINAR",
+    "speedLimit": 110,
+    "lengthKm": 17,
+    "entry": {
+      "lat": 37.832744,
+      "lng": 40.262199
+    },
+    "exit": {
+      "lat": 37.733949,
+      "lng": 40.404777
+    }
+  },
+  {
+    "id": 1416,
+    "name": "Zonguldak Alaplı / Düzce Akçakoca",
+    "province": "DÜZCE",
+    "district": "AKÇAKOCA",
+    "speedLimit": 110,
+    "lengthKm": 21,
+    "entry": {
+      "lat": 41.174727,
+      "lng": 31.376222
+    },
+    "exit": {
+      "lat": 41.086075,
+      "lng": 31.176985
+    }
+  },
+  {
+    "id": 1419,
+    "name": "Malatya Kale-Elazığ Merkez",
+    "province": "ELAZIĞ",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 43,
+    "entry": {
+      "lat": 38.432604,
+      "lng": 38.8103
+    },
+    "exit": {
+      "lat": 38.642903,
+      "lng": 39.123828
+    }
+  },
+  {
+    "id": 1421,
+    "name": "Elazığ Kovancılar-Elazığ Merkez",
+    "province": "ELAZIĞ",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 50,
+    "entry": {
+      "lat": 38.702307,
+      "lng": 39.827008
+    },
+    "exit": {
+      "lat": 38.606508,
+      "lng": 39.317322
+    }
+  },
+  {
+    "id": 1422,
+    "name": "Elazığ Merkez-Elazığ Kovancılar",
+    "province": "ELAZIĞ",
+    "district": "KOVANCILAR",
+    "speedLimit": 110,
+    "lengthKm": 50,
+    "entry": {
+      "lat": 38.606417,
+      "lng": 39.317242
+    },
+    "exit": {
+      "lat": 38.702212,
+      "lng": 39.827095
+    }
+  },
+  {
+    "id": 1425,
+    "name": "Erzincan Merkez – Erzincan Refahiye",
+    "province": "ERZİNCAN",
+    "district": "REFAHİYE",
+    "speedLimit": 110,
+    "lengthKm": 57,
+    "entry": {
+      "lat": 39.801227,
+      "lng": 39.375534
+    },
+    "exit": {
+      "lat": 39.905018,
+      "lng": 38.780788
+    }
+  },
+  {
+    "id": 1426,
+    "name": "Sivas İmranlı- Erzincan Refahiye",
+    "province": "ERZİNCAN",
+    "district": "REFAHİYE",
+    "speedLimit": 110,
+    "lengthKm": 70,
+    "entry": {
+      "lat": 39.870581,
+      "lng": 38.128488
+    },
+    "exit": {
+      "lat": 39.904901,
+      "lng": 38.780741
+    }
+  },
+  {
+    "id": 1427,
+    "name": "Erzincan Refahiye – Erzincan Merkez",
+    "province": "ERZİNCAN",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 56,
+    "entry": {
+      "lat": 39.904901,
+      "lng": 38.780741
+    },
+    "exit": {
+      "lat": 39.801133,
+      "lng": 39.375394
+    }
+  },
+  {
+    "id": 1428,
+    "name": "Erzincan Tercan – Erzincan Merkez",
+    "province": "ERZİNCAN",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 93,
+    "entry": {
+      "lat": 39.776031,
+      "lng": 40.394109
+    },
+    "exit": {
+      "lat": 39.726025,
+      "lng": 39.553912
+    }
+  },
+  {
+    "id": 1429,
+    "name": "Erzincan Merkez – Erzincan Tercan",
+    "province": "ERZİNCAN",
+    "district": "TERCAN",
+    "speedLimit": 110,
+    "lengthKm": 92,
+    "entry": {
+      "lat": 39.725922,
+      "lng": 39.553828
+    },
+    "exit": {
+      "lat": 39.775904,
+      "lng": 40.394097
+    }
+  },
+  {
+    "id": 1430,
+    "name": "Erzurum Aşkale – Erzincan Tercan",
+    "province": "ERZİNCAN",
+    "district": "TERCAN",
+    "speedLimit": 110,
+    "lengthKm": 34,
+    "entry": {
+      "lat": 39.917121,
+      "lng": 40.672405
+    },
+    "exit": {
+      "lat": 39.776031,
+      "lng": 40.394109
+    }
+  },
+  {
+    "id": 1431,
+    "name": "Erzincan Tercan – Erzurum Aşkale",
+    "province": "ERZURUM",
+    "district": "AŞKALE",
+    "speedLimit": 110,
+    "lengthKm": 34,
+    "entry": {
+      "lat": 39.775904,
+      "lng": 40.394097
+    },
+    "exit": {
+      "lat": 39.916994,
+      "lng": 40.6724
+    }
+  },
+  {
+    "id": 1432,
+    "name": "Eskişehir Merkez / Eskişehir Sivrihisar",
+    "province": "ESKİŞEHİR",
+    "district": "SİVRİHİSAR",
+    "speedLimit": 110,
+    "lengthKm": 71,
+    "entry": {
+      "lat": 39.668271,
+      "lng": 30.757327
+    },
+    "exit": {
+      "lat": 39.439268,
+      "lng": 31.520599
+    }
+  },
+  {
+    "id": 1433,
+    "name": "Ankara Merkez – Eskişehir Sivrihisar",
+    "province": "ESKİŞEHİR",
+    "district": "SİVRİHİSAR",
+    "speedLimit": 110,
+    "lengthKm": 98,
+    "entry": {
+      "lat": 39.858817,
+      "lng": 32.617465
+    },
+    "exit": {
+      "lat": 39.532282,
+      "lng": 31.633348
+    }
+  },
+  {
+    "id": 1435,
+    "name": "Kütahya Merkez - Eskişehir Merkez",
+    "province": "ESKİŞEHİR",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 51,
+    "entry": {
+      "lat": 39.486117,
+      "lng": 30.037008
+    },
+    "exit": {
+      "lat": 39.727002,
+      "lng": 30.360248
+    }
+  },
+  {
+    "id": 1436,
+    "name": "Eskişehir Sivrihisar / Eskişehir Merkez",
+    "province": "ESKİŞEHİR",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 87,
+    "entry": {
+      "lat": 39.532282,
+      "lng": 31.633348
+    },
+    "exit": {
+      "lat": 39.668389,
+      "lng": 30.757425
+    }
+  },
+  {
+    "id": 1437,
+    "name": "Eskişehir Merkez 024- Eskişehir Merkez 017",
+    "province": "ESKİŞEHİR",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 8,
+    "entry": {
+      "lat": 39.765601,
+      "lng": 30.565779
+    },
+    "exit": {
+      "lat": 39.785904,
+      "lng": 30.49404
+    }
+  },
+  {
+    "id": 1438,
+    "name": "Eskişehir Merkez 017- Eskişehir Merkez 024",
+    "province": "ESKİŞEHİR",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 8,
+    "entry": {
+      "lat": 39.785738,
+      "lng": 30.49418
+    },
+    "exit": {
+      "lat": 39.7655,
+      "lng": 30.565621
+    }
+  },
+  {
+    "id": 1439,
+    "name": "Ordu Gülyalı/Giresun Merkez",
+    "province": "GİRESUN",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 19,
+    "entry": {
+      "lat": 40.959518,
+      "lng": 38.107007
+    },
+    "exit": {
+      "lat": 40.926645,
+      "lng": 38.312088
+    }
+  },
+  {
+    "id": 1441,
+    "name": "Afyonkarahisar Sandıklı / Isparta Keçiborlu",
+    "province": "ISPARTA",
+    "district": "KEÇİBORLU",
+    "speedLimit": 110,
+    "lengthKm": 58,
+    "entry": {
+      "lat": 38.432195,
+      "lng": 30.24648
+    },
+    "exit": {
+      "lat": 37.961853,
+      "lng": 30.299363
+    }
+  },
+  {
+    "id": 1443,
+    "name": "Isparta Merkez / Isparta Keçiborlu",
+    "province": "ISPARTA",
+    "district": "KEÇİBORLU",
+    "speedLimit": 110,
+    "lengthKm": 29,
+    "entry": {
+      "lat": 37.843055,
+      "lng": 30.526677
+    },
+    "exit": {
+      "lat": 37.925063,
+      "lng": 30.301091
+    }
+  },
+  {
+    "id": 1445,
+    "name": "Isparta Keçiborlu / Isparta Merkez",
+    "province": "ISPARTA",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 29,
+    "entry": {
+      "lat": 37.925043,
+      "lng": 30.30092
+    },
+    "exit": {
+      "lat": 37.843024,
+      "lng": 30.526438
+    }
+  },
+  {
+    "id": 1446,
+    "name": "Isparta Eğirdir / Isparta Merkez",
+    "province": "ISPARTA",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 26,
+    "entry": {
+      "lat": 37.873147,
+      "lng": 30.824734
+    },
+    "exit": {
+      "lat": 37.815069,
+      "lng": 30.591343
+    }
+  },
+  {
+    "id": 1447,
+    "name": "Isparta Merkez / Isparta Eğirdir",
+    "province": "ISPARTA",
+    "district": "EĞİRDİR",
+    "speedLimit": 110,
+    "lengthKm": 26,
+    "entry": {
+      "lat": 37.815031,
+      "lng": 30.591585
+    },
+    "exit": {
+      "lat": 37.873059,
+      "lng": 30.824672
+    }
+  },
+  {
+    "id": 1448,
+    "name": "Isparta Gelendost / Isparta Eğirdir",
+    "province": "ISPARTA",
+    "district": "EĞİRDİR",
+    "speedLimit": 110,
+    "lengthKm": 30,
+    "entry": {
+      "lat": 38.06651,
+      "lng": 30.975651
+    },
+    "exit": {
+      "lat": 37.843788,
+      "lng": 30.889459
+    }
+  },
+  {
+    "id": 1449,
+    "name": "Isparta Eğirdir / Isparta Gelendost",
+    "province": "ISPARTA",
+    "district": "GELENDOST",
+    "speedLimit": 110,
+    "lengthKm": 30,
+    "entry": {
+      "lat": 37.84365,
+      "lng": 30.889474
+    },
+    "exit": {
+      "lat": 38.066472,
+      "lng": 30.975682
+    }
+  },
+  {
+    "id": 1450,
+    "name": "Isparta Şarkikaraağaç / Isparta Gelendost",
+    "province": "ISPARTA",
+    "district": "GELENDOST",
+    "speedLimit": 110,
+    "lengthKm": 37,
+    "entry": {
+      "lat": 38.092548,
+      "lng": 31.35042
+    },
+    "exit": {
+      "lat": 38.121924,
+      "lng": 31.029746
+    }
+  },
+  {
+    "id": 1451,
+    "name": "Isparta Gelendost / Isparta Şarkikaraağaç",
+    "province": "ISPARTA",
+    "district": "ŞARKİKARAAĞAÇ",
+    "speedLimit": 110,
+    "lengthKm": 37,
+    "entry": {
+      "lat": 38.121917,
+      "lng": 31.029798
+    },
+    "exit": {
+      "lat": 38.092471,
+      "lng": 31.350241
+    }
+  },
+  {
+    "id": 1452,
+    "name": "Konya Beyşehir / Isparta Şarkikaraağaç",
+    "province": "ISPARTA",
+    "district": "ŞARKİKARAAĞAÇ",
+    "speedLimit": 110,
+    "lengthKm": 51,
+    "entry": {
+      "lat": 37.702147,
+      "lng": 31.713497
+    },
+    "exit": {
+      "lat": 38.066281,
+      "lng": 31.400319
+    }
+  },
+  {
+    "id": 1453,
+    "name": "Mersin Silifke- Mersin Aydıncık",
+    "province": "MERSİN",
+    "district": "AYDINCIK",
+    "speedLimit": 110,
+    "lengthKm": 58,
+    "entry": {
+      "lat": 36.316815,
+      "lng": 33.869978
+    },
+    "exit": {
+      "lat": 36.152674,
+      "lng": 33.37006
+    }
+  },
+  {
+    "id": 1454,
+    "name": "Mersin Aydıncık- Mersin Silifke",
+    "province": "MERSİN",
+    "district": "SİLİFKE",
+    "speedLimit": 110,
+    "lengthKm": 58,
+    "entry": {
+      "lat": 36.152562,
+      "lng": 33.370131
+    },
+    "exit": {
+      "lat": 36.316702,
+      "lng": 33.870036
+    }
+  },
+  {
+    "id": 1456,
+    "name": "Karaman Kâzımkarabekir-Karaman Merkez",
+    "province": "KARAMAN",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 69,
+    "entry": {
+      "lat": 37.220236,
+      "lng": 32.972295
+    },
+    "exit": {
+      "lat": 37.201448,
+      "lng": 33.106774
+    }
+  },
+  {
+    "id": 1457,
+    "name": "Karaman Ayrancı- Karaman Merkez",
+    "province": "KARAMAN",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 12,
+    "entry": {
+      "lat": 37.365517,
+      "lng": 33.707153
+    },
+    "exit": {
+      "lat": 37.224986,
+      "lng": 33.315029
+    }
+  },
+  {
+    "id": 1459,
+    "name": "Karaman Merkez- Karaman Kâzımkarabekir",
+    "province": "KARAMAN",
+    "district": "KAZIMKARABEKİR",
+    "speedLimit": 110,
+    "lengthKm": 39,
+    "entry": {
+      "lat": 37.201591,
+      "lng": 33.106807
+    },
+    "exit": {
+      "lat": 37.220323,
+      "lng": 32.97243
+    }
+  },
+  {
+    "id": 1460,
+    "name": "Karaman Merkez-Karaman Ayrancı",
+    "province": "KARAMAN",
+    "district": "AYRANCI",
+    "speedLimit": 110,
+    "lengthKm": 39,
+    "entry": {
+      "lat": 37.224752,
+      "lng": 33.31515
+    },
+    "exit": {
+      "lat": 37.365365,
+      "lng": 33.707146
+    }
+  },
+  {
+    "id": 1463,
+    "name": "Kırşehir Mucur-Kayseri Merkez",
+    "province": "KAYSERİ",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 88,
+    "entry": {
+      "lat": 39.061188,
+      "lng": 34.396216
+    },
+    "exit": {
+      "lat": 38.774768,
+      "lng": 35.26321
+    }
+  },
+  {
+    "id": 1465,
+    "name": "Kayseri İncesu-Kayseri Merkez",
+    "province": "KAYSERİ",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 19,
+    "entry": {
+      "lat": 38.601143,
+      "lng": 35.188801
+    },
+    "exit": {
+      "lat": 38.741757,
+      "lng": 35.297507
+    }
+  },
+  {
+    "id": 1466,
+    "name": "Kayseri Pınarbaşı- Kayseri Merkez",
+    "province": "KAYSERİ",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 59,
+    "entry": {
+      "lat": 38.688379,
+      "lng": 36.351747
+    },
+    "exit": {
+      "lat": 38.641476,
+      "lng": 35.705871
+    }
+  },
+  {
+    "id": 1467,
+    "name": "Nevşehir Avanos- Kayseri Merkez (Ç.Y)",
+    "province": "KAYSERİ",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 37,
+    "entry": {
+      "lat": 38.70393,
+      "lng": 34.856202
+    },
+    "exit": {
+      "lat": 38.676025,
+      "lng": 35.237096
+    }
+  },
+  {
+    "id": 1468,
+    "name": "Nevşehir Avanos- Kayseri Merkez (A.Y)",
+    "province": "KAYSERİ",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 45,
+    "entry": {
+      "lat": 38.70393,
+      "lng": 34.856202
+    },
+    "exit": {
+      "lat": 38.741757,
+      "lng": 35.297507
+    }
+  },
+  {
+    "id": 1470,
+    "name": "Nevşehir Ürgüp-Kayseri (A.Y)",
+    "province": "KAYSERİ",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 45,
+    "entry": {
+      "lat": 38.662179,
+      "lng": 34.918629
+    },
+    "exit": {
+      "lat": 38.741757,
+      "lng": 35.297507
+    }
+  },
+  {
+    "id": 1472,
+    "name": "Kayseri Merkez- Kayseri İncesu",
+    "province": "KAYSERİ",
+    "district": "İNCESU",
+    "speedLimit": 110,
+    "lengthKm": 19,
+    "entry": {
+      "lat": 38.741882,
+      "lng": 35.297358
+    },
+    "exit": {
+      "lat": 38.601125,
+      "lng": 35.188627
+    }
+  },
+  {
+    "id": 1473,
+    "name": "Kayseri Yeşilhisar- Kayseri İncesu",
+    "province": "KAYSERİ",
+    "district": "İNCESU",
+    "speedLimit": 110,
+    "lengthKm": 34,
+    "entry": {
+      "lat": 38.319263,
+      "lng": 35.090585
+    },
+    "exit": {
+      "lat": 38.601143,
+      "lng": 35.188801
+    }
+  },
+  {
+    "id": 1474,
+    "name": "Kayseri İncesu-Kayseri Yeşilhisar",
+    "province": "KAYSERİ",
+    "district": "YEŞİLHİSAR",
+    "speedLimit": 110,
+    "lengthKm": 34,
+    "entry": {
+      "lat": 38.601125,
+      "lng": 35.188627
+    },
+    "exit": {
+      "lat": 38.319227,
+      "lng": 35.090272
+    }
+  },
+  {
+    "id": 1476,
+    "name": "Kayseri Merkez- Kayseri Pınarbaşı",
+    "province": "KAYSERİ",
+    "district": "PINARBAŞI",
+    "speedLimit": 110,
+    "lengthKm": 59,
+    "entry": {
+      "lat": 38.641455,
+      "lng": 35.705829
+    },
+    "exit": {
+      "lat": 38.688273,
+      "lng": 36.351879
+    }
+  },
+  {
+    "id": 1477,
+    "name": "Kayseri Pınarbaşı- Kayseri Pınarbaşı (Malatya İst.)",
+    "province": "KAYSERİ",
+    "district": "PINARBAŞI",
+    "speedLimit": 110,
+    "lengthKm": 11,
+    "entry": {
+      "lat": 38.688273,
+      "lng": 36.351879
+    },
+    "exit": {
+      "lat": 38.748644,
+      "lng": 36.447342
+    }
+  },
+  {
+    "id": 1478,
+    "name": "Kayseri Pınarbaşı- Kayseri Pınarbaşı (Kayseri İst.)",
+    "province": "KAYSERİ",
+    "district": "PINARBAŞI",
+    "speedLimit": 110,
+    "lengthKm": 11,
+    "entry": {
+      "lat": 38.748753,
+      "lng": 36.44724
+    },
+    "exit": {
+      "lat": 38.688379,
+      "lng": 36.351747
+    }
+  },
+  {
+    "id": 1480,
+    "name": "Kırıkkale Balışeyh -Kırıkkale Merkez",
+    "province": "KIRIKKALE",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 12,
+    "entry": {
+      "lat": 39.915227,
+      "lng": 33.74274
+    },
+    "exit": {
+      "lat": 39.866996,
+      "lng": 33.620407
+    }
+  },
+  {
+    "id": 1482,
+    "name": "Kırıkkale Merkez- Kırıkkale Balışeyh",
+    "province": "KIRIKKALE",
+    "district": "BALIŞEYH",
+    "speedLimit": 110,
+    "lengthKm": 12,
+    "entry": {
+      "lat": 39.866868,
+      "lng": 33.620396
+    },
+    "exit": {
+      "lat": 39.915094,
+      "lng": 33.7428
+    }
+  },
+  {
+    "id": 1483,
+    "name": "Kırıkkale Delice-Kırıkkale Balışeyh",
+    "province": "KIRIKKALE",
+    "district": "BALIŞEYH",
+    "speedLimit": 110,
+    "lengthKm": 26,
+    "entry": {
+      "lat": 39.931361,
+      "lng": 34.020049
+    },
+    "exit": {
+      "lat": 39.915227,
+      "lng": 33.74274
+    }
+  },
+  {
+    "id": 1484,
+    "name": "Yozgat Merkez-Kırıkkale Balışeyh",
+    "province": "KIRIKKALE",
+    "district": "BALIŞEYH",
+    "speedLimit": 110,
+    "lengthKm": 113,
+    "entry": {
+      "lat": 39.807454,
+      "lng": 34.770513
+    },
+    "exit": {
+      "lat": 39.915227,
+      "lng": 33.74274
+    }
+  },
+  {
+    "id": 1485,
+    "name": "Kırıkkale Balışeyh -Kırıkkale Delice",
+    "province": "KIRIKKALE",
+    "district": "DELİCE",
+    "speedLimit": 110,
+    "lengthKm": 26,
+    "entry": {
+      "lat": 39.915094,
+      "lng": 33.7428
+    },
+    "exit": {
+      "lat": 39.931272,
+      "lng": 34.020197
+    }
+  },
+  {
+    "id": 1486,
+    "name": "Çorum Sungurlu -Kırıkkale Delice",
+    "province": "KIRIKKALE",
+    "district": "DELİCE",
+    "speedLimit": 110,
+    "lengthKm": 40,
+    "entry": {
+      "lat": 40.158299,
+      "lng": 34.358003
+    },
+    "exit": {
+      "lat": 39.952155,
+      "lng": 34.041361
+    }
+  },
+  {
+    "id": 1490,
+    "name": "Kırşehir Akpınar- Kırıkkale Keskin",
+    "province": "KIRIKKALE",
+    "district": "KESKİN",
+    "speedLimit": 110,
+    "lengthKm": 42,
+    "entry": {
+      "lat": 39.45956,
+      "lng": 33.954192
+    },
+    "exit": {
+      "lat": 39.678673,
+      "lng": 33.598833
+    }
+  },
+  {
+    "id": 1503,
+    "name": "Kayseri Merkez- Kırşehir Mucur",
+    "province": "KIRŞEHİR",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 88,
+    "entry": {
+      "lat": 38.774926,
+      "lng": 35.263237
+    },
+    "exit": {
+      "lat": 39.061277,
+      "lng": 34.396354
+    }
+  },
+  {
+    "id": 1504,
+    "name": "Kırıkkale Keskin-Kırşehir Akpınar",
+    "province": "KIRŞEHİR",
+    "district": "AKPINAR",
+    "speedLimit": 110,
+    "lengthKm": 42,
+    "entry": {
+      "lat": 39.678609,
+      "lng": 33.598672
+    },
+    "exit": {
+      "lat": 39.459524,
+      "lng": 33.954072
+    }
+  },
+  {
+    "id": 1505,
+    "name": "Konya Ilgın- Konya Akşehir",
+    "province": "KONYA",
+    "district": "AKŞEHİR",
+    "speedLimit": 110,
+    "lengthKm": 33,
+    "entry": {
+      "lat": 38.280991,
+      "lng": 31.880066
+    },
+    "exit": {
+      "lat": 38.352758,
+      "lng": 31.478224
+    }
+  },
+  {
+    "id": 1507,
+    "name": "Konya Akşehir (A.Y)-Konya Akşehir (K.Y)",
+    "province": "KONYA",
+    "district": "AKŞEHİR",
+    "speedLimit": 110,
+    "lengthKm": 10,
+    "entry": {
+      "lat": 38.396657,
+      "lng": 31.376894
+    },
+    "exit": {
+      "lat": 38.352624,
+      "lng": 31.478163
+    }
+  },
+  {
+    "id": 1508,
+    "name": "Konya Akşehir (K.Y)-Konya Akşehir (A.Y)",
+    "province": "KONYA",
+    "district": "AKŞEHİR",
+    "speedLimit": 110,
+    "lengthKm": 10,
+    "entry": {
+      "lat": 38.352758,
+      "lng": 31.478224
+    },
+    "exit": {
+      "lat": 38.396753,
+      "lng": 31.377003
+    }
+  },
+  {
+    "id": 1509,
+    "name": "Konya Akşehir – Konya Ilgın",
+    "province": "KONYA",
+    "district": "AKŞEHİR",
+    "speedLimit": 110,
+    "lengthKm": 35,
+    "entry": {
+      "lat": 38.352624,
+      "lng": 31.478163
+    },
+    "exit": {
+      "lat": 38.280814,
+      "lng": 31.879976
+    }
+  },
+  {
+    "id": 1510,
+    "name": "Afyonkarahisar Çay - Konya Akşehir",
+    "province": "KONYA",
+    "district": "AKŞEHİR",
+    "speedLimit": 110,
+    "lengthKm": 38,
+    "entry": {
+      "lat": 38.591621,
+      "lng": 31.04824
+    },
+    "exit": {
+      "lat": 38.396657,
+      "lng": 31.376894
+    }
+  },
+  {
+    "id": 1511,
+    "name": "Isparta Şarkikaraağaç / Konya Beyşehir",
+    "province": "KONYA",
+    "district": "BEYŞEHİR",
+    "speedLimit": 110,
+    "lengthKm": 51,
+    "entry": {
+      "lat": 38.066165,
+      "lng": 31.400206
+    },
+    "exit": {
+      "lat": 37.70213,
+      "lng": 31.713433
+    }
+  },
+  {
+    "id": 1513,
+    "name": "Konya Seydişehir / Konya Beyşehir ",
+    "province": "KONYA",
+    "district": "BEYŞEHİR",
+    "speedLimit": 110,
+    "lengthKm": 35,
+    "entry": {
+      "lat": 37.463017,
+      "lng": 31.866227
+    },
+    "exit": {
+      "lat": 37.702147,
+      "lng": 31.713497
+    }
+  },
+  {
+    "id": 1514,
+    "name": "Konya Seydişehir / Konya Beyşehir ",
+    "province": "KONYA",
+    "district": "BEYŞEHİR",
+    "speedLimit": 110,
+    "lengthKm": 42,
+    "entry": {
+      "lat": 37.391517,
+      "lng": 31.865865
+    },
+    "exit": {
+      "lat": 37.702147,
+      "lng": 31.713497
+    }
+  },
+  {
+    "id": 1515,
+    "name": "Konya Merkez-Konya Cihanbeyli",
+    "province": "KONYA",
+    "district": "CİHANBEYLİ",
+    "speedLimit": 110,
+    "lengthKm": 70,
+    "entry": {
+      "lat": 38.031316,
+      "lng": 32.641506
+    },
+    "exit": {
+      "lat": 38.597437,
+      "lng": 32.911433
+    }
+  },
+  {
+    "id": 1516,
+    "name": "Konya Cihanbeyli-Konya Cihanbeyli",
+    "province": "KONYA",
+    "district": "CİHANBEYLİ",
+    "speedLimit": 110,
+    "lengthKm": 14,
+    "entry": {
+      "lat": 38.597437,
+      "lng": 32.911433
+    },
+    "exit": {
+      "lat": 38.715542,
+      "lng": 32.920543
+    }
+  },
+  {
+    "id": 1517,
+    "name": "Konya Cihanbeyli-Konya Cihanbeyli",
+    "province": "KONYA",
+    "district": "CİHANBEYLİ",
+    "speedLimit": 110,
+    "lengthKm": 14,
+    "entry": {
+      "lat": 38.715554,
+      "lng": 32.920396
+    },
+    "exit": {
+      "lat": 38.597462,
+      "lng": 32.911284
+    }
+  },
+  {
+    "id": 1518,
+    "name": "Konya Kulu -Konya Cihanbeyli",
+    "province": "KONYA",
+    "district": "CİHANBEYLİ",
+    "speedLimit": 110,
+    "lengthKm": 40,
+    "entry": {
+      "lat": 39.056702,
+      "lng": 33.050371
+    },
+    "exit": {
+      "lat": 38.715554,
+      "lng": 32.920396
+    }
+  },
+  {
+    "id": 1519,
+    "name": "Konya Karapınar- Konya Ereğli",
+    "province": "KONYA",
+    "district": "EREĞLİ",
+    "speedLimit": 110,
+    "lengthKm": 39,
+    "entry": {
+      "lat": 37.716141,
+      "lng": 33.469452
+    },
+    "exit": {
+      "lat": 37.537,
+      "lng": 34.00324
+    }
+  },
+  {
+    "id": 1524,
+    "name": "Konya Karatay – Konya Karapınar",
+    "province": "KONYA",
+    "district": "KARAPINAR",
+    "speedLimit": 110,
+    "lengthKm": 78,
+    "entry": {
+      "lat": 37.859566,
+      "lng": 32.615166
+    },
+    "exit": {
+      "lat": 37.716141,
+      "lng": 33.469452
+    }
+  },
+  {
+    "id": 1525,
+    "name": "Konya Ereğli- Konya Karapınar",
+    "province": "KONYA",
+    "district": "KARAPINAR",
+    "speedLimit": 110,
+    "lengthKm": 39,
+    "entry": {
+      "lat": 37.537089,
+      "lng": 34.003351
+    },
+    "exit": {
+      "lat": 37.716253,
+      "lng": 33.469437
+    }
+  },
+  {
+    "id": 1529,
+    "name": "Konya Cihanbeyli-Konya Kulu",
+    "province": "KONYA",
+    "district": "KULU",
+    "speedLimit": 110,
+    "lengthKm": 40,
+    "entry": {
+      "lat": 38.715542,
+      "lng": 32.920543
+    },
+    "exit": {
+      "lat": 39.056646,
+      "lng": 33.050527
+    }
+  },
+  {
+    "id": 1531,
+    "name": "Konya Karapınar- Konya Karatay",
+    "province": "KONYA",
+    "district": "KARATAY",
+    "speedLimit": 110,
+    "lengthKm": 78,
+    "entry": {
+      "lat": 37.716253,
+      "lng": 33.469437
+    },
+    "exit": {
+      "lat": 37.859744,
+      "lng": 32.61514
+    }
+  },
+  {
+    "id": 1533,
+    "name": "Konya Cihanbeyli -Konya Merkez",
+    "province": "KONYA",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 70,
+    "entry": {
+      "lat": 38.597462,
+      "lng": 32.911284
+    },
+    "exit": {
+      "lat": 38.031499,
+      "lng": 32.64126
+    }
+  },
+  {
+    "id": 1534,
+    "name": "Aksaray Sultanhanı-Konya Merkez",
+    "province": "KONYA",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 84,
+    "entry": {
+      "lat": 38.249875,
+      "lng": 33.524283
+    },
+    "exit": {
+      "lat": 37.965719,
+      "lng": 32.657746
+    }
+  },
+  {
+    "id": 1535,
+    "name": "Konya Seydişehir- Konya Merkez",
+    "province": "KONYA",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 70,
+    "entry": {
+      "lat": 37.463029,
+      "lng": 31.866429
+    },
+    "exit": {
+      "lat": 37.801479,
+      "lng": 32.37425
+    }
+  },
+  {
+    "id": 1537,
+    "name": "Konya Beyşehir- Konya Seydişehir",
+    "province": "KONYA",
+    "district": "SEYDİŞEHİR",
+    "speedLimit": 110,
+    "lengthKm": 35,
+    "entry": {
+      "lat": 37.70213,
+      "lng": 31.713433
+    },
+    "exit": {
+      "lat": 37.463029,
+      "lng": 31.866429
+    }
+  },
+  {
+    "id": 1538,
+    "name": "Konya Beyşehir- Konya Seydişehir",
+    "province": "KONYA",
+    "district": "SEYDİŞEHİR",
+    "speedLimit": 110,
+    "lengthKm": 42,
+    "entry": {
+      "lat": 37.70213,
+      "lng": 31.713433
+    },
+    "exit": {
+      "lat": 37.39143,
+      "lng": 31.865718
+    }
+  },
+  {
+    "id": 1539,
+    "name": "Konya Merkez- Konya Seydişehir",
+    "province": "KONYA",
+    "district": "SEYDİŞEHİR",
+    "speedLimit": 110,
+    "lengthKm": 71,
+    "entry": {
+      "lat": 37.80157,
+      "lng": 32.374098
+    },
+    "exit": {
+      "lat": 37.463017,
+      "lng": 31.866227
+    }
+  },
+  {
+    "id": 1544,
+    "name": "Kütahya Altıntaş / Kütahya Merkez",
+    "province": "KÜTAHYA",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 38,
+    "entry": {
+      "lat": 39.080971,
+      "lng": 30.126246
+    },
+    "exit": {
+      "lat": 39.378321,
+      "lng": 30.050682
+    }
+  },
+  {
+    "id": 1546,
+    "name": "Kütahya Tavşanlı / Kütahya Merkez",
+    "province": "KÜTAHYA",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 36,
+    "entry": {
+      "lat": 39.540464,
+      "lng": 29.538882
+    },
+    "exit": {
+      "lat": 39.468095,
+      "lng": 29.916388
+    }
+  },
+  {
+    "id": 1547,
+    "name": "Eskişehir Merkez - Kütahya Merkez",
+    "province": "KÜTAHYA",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 52,
+    "entry": {
+      "lat": 39.727118,
+      "lng": 30.360264
+    },
+    "exit": {
+      "lat": 39.486094,
+      "lng": 30.036815
+    }
+  },
+  {
+    "id": 1548,
+    "name": "Kütahya Merkez / Kütahya Altıntaş",
+    "province": "KÜTAHYA",
+    "district": "ALTINTAŞ",
+    "speedLimit": 110,
+    "lengthKm": 38,
+    "entry": {
+      "lat": 39.378209,
+      "lng": 30.050565
+    },
+    "exit": {
+      "lat": 39.081048,
+      "lng": 30.126105
+    }
+  },
+  {
+    "id": 1552,
+    "name": "Kütahya Merkez / Kütahya Tavşanlı",
+    "province": "KÜTAHYA",
+    "district": "TAVŞANLI",
+    "speedLimit": 110,
+    "lengthKm": 36,
+    "entry": {
+      "lat": 39.468187,
+      "lng": 29.916514
+    },
+    "exit": {
+      "lat": 39.540592,
+      "lng": 29.538883
+    }
+  },
+  {
+    "id": 1553,
+    "name": "Bursa Harmancık / Kütahya Tavşanlı",
+    "province": "KÜTAHYA",
+    "district": "TAVŞANLI",
+    "speedLimit": 110,
+    "lengthKm": 30,
+    "entry": {
+      "lat": 39.685824,
+      "lng": 29.174907
+    },
+    "exit": {
+      "lat": 39.557364,
+      "lng": 29.464368
+    }
+  },
+  {
+    "id": 1554,
+    "name": "Elazığ Merkez- Malatya Kale",
+    "province": "MALATYA",
+    "district": "KALE",
+    "speedLimit": 110,
+    "lengthKm": 43,
+    "entry": {
+      "lat": 38.643039,
+      "lng": 39.123746
+    },
+    "exit": {
+      "lat": 38.432669,
+      "lng": 38.810203
+    }
+  },
+  {
+    "id": 1556,
+    "name": "Malatya Merkez – Malatya Kale",
+    "province": "MALATYA",
+    "district": "KALE",
+    "speedLimit": 110,
+    "lengthKm": 32,
+    "entry": {
+      "lat": 38.332067,
+      "lng": 38.484952
+    },
+    "exit": {
+      "lat": 38.432606,
+      "lng": 38.810314
+    }
+  },
+  {
+    "id": 1557,
+    "name": "Malatya Kale- Malatya Merkez",
+    "province": "MALATYA",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 32,
+    "entry": {
+      "lat": 38.432669,
+      "lng": 38.810203
+    },
+    "exit": {
+      "lat": 38.332186,
+      "lng": 38.484942
+    }
+  },
+  {
+    "id": 1560,
+    "name": "Uşak Merkez (İzmir Yolu) – Manisa Kula",
+    "province": "MANİSA",
+    "district": "KULA",
+    "speedLimit": 110,
+    "lengthKm": 67,
+    "entry": {
+      "lat": 38.674704,
+      "lng": 29.340367
+    },
+    "exit": {
+      "lat": 38.547255,
+      "lng": 28.669982
+    }
+  },
+  {
+    "id": 1561,
+    "name": "Manisa Ahmetli – Manisa Kula ",
+    "province": "MANİSA",
+    "district": "KULA",
+    "speedLimit": 110,
+    "lengthKm": 63,
+    "entry": {
+      "lat": 38.515223,
+      "lng": 27.945166
+    },
+    "exit": {
+      "lat": 38.545777,
+      "lng": 28.621865
+    }
+  },
+  {
+    "id": 1563,
+    "name": "Manisa Kula – Manisa Ahmetli ",
+    "province": "MANİSA",
+    "district": "AHMETLİ",
+    "speedLimit": 110,
+    "lengthKm": 64,
+    "entry": {
+      "lat": 38.545886,
+      "lng": 28.621895
+    },
+    "exit": {
+      "lat": 38.515355,
+      "lng": 27.945111
+    }
+  },
+  {
+    "id": 1565,
+    "name": "Manisa Turgutlu – Manisa Ahmetli ",
+    "province": "MANİSA",
+    "district": "AHMETLİ",
+    "speedLimit": 110,
+    "lengthKm": 17,
+    "entry": {
+      "lat": 38.49563,
+      "lng": 27.738856
+    },
+    "exit": {
+      "lat": 38.512495,
+      "lng": 27.918357
+    }
+  },
+  {
+    "id": 1569,
+    "name": "Manisa Ahmetli – Manisa Turgutlu ",
+    "province": "MANİSA",
+    "district": "TURGUTLU",
+    "speedLimit": 110,
+    "lengthKm": 17,
+    "entry": {
+      "lat": 38.512615,
+      "lng": 27.918377
+    },
+    "exit": {
+      "lat": 38.495794,
+      "lng": 27.738877
+    }
+  },
+  {
+    "id": 1570,
+    "name": "Manisa Merkez – Manisa Turgutlu ",
+    "province": "MANİSA",
+    "district": "TURGUTLU",
+    "speedLimit": 110,
+    "lengthKm": 23,
+    "entry": {
+      "lat": 38.60238,
+      "lng": 27.494447
+    },
+    "exit": {
+      "lat": 38.48831,
+      "lng": 27.693095
+    }
+  },
+  {
+    "id": 1572,
+    "name": "Manisa Turgutlu – Manisa Merkez",
+    "province": "MANİSA",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 23,
+    "entry": {
+      "lat": 38.488455,
+      "lng": 27.693154
+    },
+    "exit": {
+      "lat": 38.602479,
+      "lng": 27.494502
+    }
+  },
+  {
+    "id": 1573,
+    "name": "Diyarbakır Çınar / Mardin Merkez",
+    "province": "MARDİN",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 52,
+    "entry": {
+      "lat": 37.704921,
+      "lng": 40.431562
+    },
+    "exit": {
+      "lat": 37.340462,
+      "lng": 40.683256
+    }
+  },
+  {
+    "id": 1581,
+    "name": "Muğla Merkez – Muğla Yatağan ",
+    "province": "MUĞLA",
+    "district": "YATAĞAN",
+    "speedLimit": 110,
+    "lengthKm": 21,
+    "entry": {
+      "lat": 37.23352,
+      "lng": 28.303659
+    },
+    "exit": {
+      "lat": 37.355515,
+      "lng": 28.158473
+    }
+  },
+  {
+    "id": 1582,
+    "name": "Muğla Yatağan – Muğla Merkez ",
+    "province": "MUĞLA",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 21,
+    "entry": {
+      "lat": 37.355551,
+      "lng": 28.158383
+    },
+    "exit": {
+      "lat": 37.23339,
+      "lng": 28.303579
+    }
+  },
+  {
+    "id": 1585,
+    "name": "Denizli Kale – Muğla Merkez ",
+    "province": "MUĞLA",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 61,
+    "entry": {
+      "lat": 37.41581,
+      "lng": 28.834904
+    },
+    "exit": {
+      "lat": 37.182513,
+      "lng": 28.446283
+    }
+  },
+  {
+    "id": 1598,
+    "name": "Bitlis Güroymak -Muş Merkez",
+    "province": "MUŞ",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 45,
+    "entry": {
+      "lat": 38.590027,
+      "lng": 41.990925
+    },
+    "exit": {
+      "lat": 38.74169,
+      "lng": 41.53241
+    }
+  },
+  {
+    "id": 1599,
+    "name": "Bingöl Solhan-Muş Merkez",
+    "province": "MUŞ",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 49,
+    "entry": {
+      "lat": 38.968454,
+      "lng": 41.065503
+    },
+    "exit": {
+      "lat": 38.79555,
+      "lng": 41.497102
+    }
+  },
+  {
+    "id": 1600,
+    "name": "Aksaray Merkez- Nevşehir Merkez",
+    "province": "NEVŞEHİR",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 61,
+    "entry": {
+      "lat": 38.402495,
+      "lng": 34.024381
+    },
+    "exit": {
+      "lat": 38.579179,
+      "lng": 34.661334
+    }
+  },
+  {
+    "id": 1602,
+    "name": "Kayseri Merkez (Ç.Y)-Nevşehir Avanos",
+    "province": "NEVŞEHİR",
+    "district": "AVANOS",
+    "speedLimit": 110,
+    "lengthKm": 37,
+    "entry": {
+      "lat": 38.676083,
+      "lng": 35.237265
+    },
+    "exit": {
+      "lat": 38.704002,
+      "lng": 34.856348
+    }
+  },
+  {
+    "id": 1603,
+    "name": "Kayseri Merkez (A.Y)-Nevşehir Avanos",
+    "province": "NEVŞEHİR",
+    "district": "AVANOS",
+    "speedLimit": 110,
+    "lengthKm": 45,
+    "entry": {
+      "lat": 38.741882,
+      "lng": 35.297358
+    },
+    "exit": {
+      "lat": 38.704002,
+      "lng": 34.856348
+    }
+  },
+  {
+    "id": 1608,
+    "name": "Kayseri (G.Y)- Nevşehir Ürgüp",
+    "province": "NEVŞEHİR",
+    "district": "ÜRGÜP",
+    "speedLimit": 110,
+    "lengthKm": 36,
+    "entry": {
+      "lat": 38.676728,
+      "lng": 35.237211
+    },
+    "exit": {
+      "lat": 38.66218,
+      "lng": 34.918486
+    }
+  },
+  {
+    "id": 1609,
+    "name": "Kayseri (A.Y)- Nevşehir Ürgüp",
+    "province": "NEVŞEHİR",
+    "district": "ÜRGÜP",
+    "speedLimit": 110,
+    "lengthKm": 45,
+    "entry": {
+      "lat": 38.741908,
+      "lng": 35.297365
+    },
+    "exit": {
+      "lat": 38.66218,
+      "lng": 34.918486
+    }
+  },
+  {
+    "id": 1613,
+    "name": "Ordu Gülyalı/Ordu Gülyalı",
+    "province": "ORDU",
+    "district": "GÜLYALI",
+    "speedLimit": 110,
+    "lengthKm": 6,
+    "entry": {
+      "lat": 40.959629,
+      "lng": 38.107065
+    },
+    "exit": {
+      "lat": 40.972365,
+      "lng": 38.033203
+    }
+  },
+  {
+    "id": 1614,
+    "name": "Ordu Gülyalı/Ordu Gülyalı",
+    "province": "ORDU",
+    "district": "GÜLYALI",
+    "speedLimit": 110,
+    "lengthKm": 7,
+    "entry": {
+      "lat": 40.972154,
+      "lng": 38.033186
+    },
+    "exit": {
+      "lat": 40.959516,
+      "lng": 38.107003
+    }
+  },
+  {
+    "id": 1615,
+    "name": "Giresun Merkez/Ordu Gülyalı",
+    "province": "ORDU",
+    "district": "GÜLYALI",
+    "speedLimit": 110,
+    "lengthKm": 19,
+    "entry": {
+      "lat": 40.92674,
+      "lng": 38.312202
+    },
+    "exit": {
+      "lat": 40.959629,
+      "lng": 38.107065
+    }
+  },
+  {
+    "id": 1616,
+    "name": "Trabzon Of/Rize İyidere",
+    "province": "RİZE",
+    "district": "İYİDERE",
+    "speedLimit": 110,
+    "lengthKm": 6,
+    "entry": {
+      "lat": 40.953546,
+      "lng": 40.281883
+    },
+    "exit": {
+      "lat": 40.989999,
+      "lng": 40.331408
+    }
+  },
+  {
+    "id": 1617,
+    "name": "Rize Merkez/Rize İyidere",
+    "province": "RİZE",
+    "district": "İYİDERE",
+    "speedLimit": 110,
+    "lengthKm": 15,
+    "entry": {
+      "lat": 41.037073,
+      "lng": 40.487718
+    },
+    "exit": {
+      "lat": 40.990052,
+      "lng": 40.331226
+    }
+  },
+  {
+    "id": 1618,
+    "name": "Rize İyidere /Rize Merkez",
+    "province": "RİZE",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 15,
+    "entry": {
+      "lat": 40.989999,
+      "lng": 40.331408
+    },
+    "exit": {
+      "lat": 41.036958,
+      "lng": 40.487805
+    }
+  },
+  {
+    "id": 1619,
+    "name": "Rize Fındıklı/Rize Merkez",
+    "province": "RİZE",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 57,
+    "entry": {
+      "lat": 41.288079,
+      "lng": 41.180803
+    },
+    "exit": {
+      "lat": 41.056683,
+      "lng": 40.621319
+    }
+  },
+  {
+    "id": 1620,
+    "name": "Rize Merkez/Rize Fındıklı",
+    "province": "RİZE",
+    "district": "FINDIKLI",
+    "speedLimit": 110,
+    "lengthKm": 57,
+    "entry": {
+      "lat": 41.056578,
+      "lng": 40.621404
+    },
+    "exit": {
+      "lat": 41.287968,
+      "lng": 41.180901
+    }
+  },
+  {
+    "id": 1621,
+    "name": "Artvin Arhavi/Rize Fındıklı",
+    "province": "RİZE",
+    "district": "FINDIKLI",
+    "speedLimit": 110,
+    "lengthKm": 17,
+    "entry": {
+      "lat": 41.369441,
+      "lng": 41.337564
+    },
+    "exit": {
+      "lat": 41.288079,
+      "lng": 41.180803
+    }
+  },
+  {
+    "id": 1624,
+    "name": "Samsun Kavak/Samsun Merkez",
+    "province": "SAMSUN",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 35,
+    "entry": {
+      "lat": 41.068461,
+      "lng": 36.058347
+    },
+    "exit": {
+      "lat": 41.291383,
+      "lng": 36.231853
+    }
+  },
+  {
+    "id": 1625,
+    "name": "Samsun Çarşamba/Samsun Merkez",
+    "province": "SAMSUN",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 18,
+    "entry": {
+      "lat": 41.212203,
+      "lng": 36.681291
+    },
+    "exit": {
+      "lat": 41.226676,
+      "lng": 36.470686
+    }
+  },
+  {
+    "id": 1626,
+    "name": "Samsun 19 Mayıs / Samsun Merkez",
+    "province": "SAMSUN",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 16,
+    "entry": {
+      "lat": 41.480244,
+      "lng": 36.094592
+    },
+    "exit": {
+      "lat": 41.378163,
+      "lng": 36.219953
+    }
+  },
+  {
+    "id": 1627,
+    "name": "Samsun Merkez / Samsun 19 Mayıs",
+    "province": "SAMSUN",
+    "district": "ONDOKUZMAYIS",
+    "speedLimit": 110,
+    "lengthKm": 16,
+    "entry": {
+      "lat": 41.378252,
+      "lng": 36.220086
+    },
+    "exit": {
+      "lat": 41.480294,
+      "lng": 36.094739
+    }
+  },
+  {
+    "id": 1628,
+    "name": "Samsun Bafra / Samsun  19 Mayıs",
+    "province": "SAMSUN",
+    "district": "ONDOKUZMAYIS",
+    "speedLimit": 110,
+    "lengthKm": 12,
+    "entry": {
+      "lat": 41.546073,
+      "lng": 35.928614
+    },
+    "exit": {
+      "lat": 41.504289,
+      "lng": 36.051132
+    }
+  },
+  {
+    "id": 1629,
+    "name": "Samsun Havza/Samsun Kavak",
+    "province": "SAMSUN",
+    "district": "KAVAK",
+    "speedLimit": 110,
+    "lengthKm": 27,
+    "entry": {
+      "lat": 40.989635,
+      "lng": 35.712357
+    },
+    "exit": {
+      "lat": 41.066488,
+      "lng": 36.008154
+    }
+  },
+  {
+    "id": 1630,
+    "name": "Samsun Merkez/Samsun Kavak",
+    "province": "SAMSUN",
+    "district": "KAVAK",
+    "speedLimit": 110,
+    "lengthKm": 35,
+    "entry": {
+      "lat": 41.291535,
+      "lng": 36.23184
+    },
+    "exit": {
+      "lat": 41.068607,
+      "lng": 36.058274
+    }
+  },
+  {
+    "id": 1631,
+    "name": "Samsun Kavak/Samsun Havza",
+    "province": "SAMSUN",
+    "district": "HAVZA",
+    "speedLimit": 110,
+    "lengthKm": 27,
+    "entry": {
+      "lat": 41.06662,
+      "lng": 36.008094
+    },
+    "exit": {
+      "lat": 40.989722,
+      "lng": 35.712222
+    }
+  },
+  {
+    "id": 1632,
+    "name": "Samsun Terme/Samsun Çarşamba",
+    "province": "SAMSUN",
+    "district": "ÇARŞAMBA",
+    "speedLimit": 110,
+    "lengthKm": 16,
+    "entry": {
+      "lat": 41.214155,
+      "lng": 36.940664
+    },
+    "exit": {
+      "lat": 41.210484,
+      "lng": 36.754843
+    }
+  },
+  {
+    "id": 1633,
+    "name": "Samsun Merkez/Samsun Çarşamba",
+    "province": "SAMSUN",
+    "district": "ÇARŞAMBA",
+    "speedLimit": 110,
+    "lengthKm": 18,
+    "entry": {
+      "lat": 41.226531,
+      "lng": 36.470738
+    },
+    "exit": {
+      "lat": 41.212095,
+      "lng": 36.681187
+    }
+  },
+  {
+    "id": 1634,
+    "name": "Samsun Çarşamba/Samsun Terme",
+    "province": "SAMSUN",
+    "district": "TERME",
+    "speedLimit": 110,
+    "lengthKm": 16,
+    "entry": {
+      "lat": 41.210355,
+      "lng": 36.754876
+    },
+    "exit": {
+      "lat": 41.214026,
+      "lng": 36.94061
+    }
+  },
+  {
+    "id": 1635,
+    "name": "Samsun 19 Mayıs / Samsun Bafra",
+    "province": "SAMSUN",
+    "district": "BAFRA",
+    "speedLimit": 110,
+    "lengthKm": 12,
+    "entry": {
+      "lat": 41.504488,
+      "lng": 36.051292
+    },
+    "exit": {
+      "lat": 41.546116,
+      "lng": 35.928767
+    }
+  },
+  {
+    "id": 1636,
+    "name": "Samsun Alaçam / Samsun Bafra",
+    "province": "SAMSUN",
+    "district": "BAFRA",
+    "speedLimit": 110,
+    "lengthKm": 27,
+    "entry": {
+      "lat": 41.610975,
+      "lng": 35.644377
+    },
+    "exit": {
+      "lat": 41.546073,
+      "lng": 35.928614
+    }
+  },
+  {
+    "id": 1637,
+    "name": "Samsun Bafra / Samsun Alaçam",
+    "province": "SAMSUN",
+    "district": "ALAÇAM",
+    "speedLimit": 110,
+    "lengthKm": 27,
+    "entry": {
+      "lat": 41.546116,
+      "lng": 35.928767
+    },
+    "exit": {
+      "lat": 41.611082,
+      "lng": 35.644418
+    }
+  },
+  {
+    "id": 1638,
+    "name": "Samsun Yakakent/ Samsun Alaçam",
+    "province": "SAMSUN",
+    "district": "ALAÇAM",
+    "speedLimit": 110,
+    "lengthKm": 11,
+    "entry": {
+      "lat": 41.645694,
+      "lng": 35.473281
+    },
+    "exit": {
+      "lat": 41.617652,
+      "lng": 35.595708
+    }
+  },
+  {
+    "id": 1639,
+    "name": "Samsun Alaçam / Samsun Yakakent",
+    "province": "SAMSUN",
+    "district": "YAKAKENT",
+    "speedLimit": 110,
+    "lengthKm": 10,
+    "entry": {
+      "lat": 41.61773,
+      "lng": 35.595784
+    },
+    "exit": {
+      "lat": 41.645794,
+      "lng": 35.473321
+    }
+  },
+  {
+    "id": 1640,
+    "name": "Sinop Gerze / Samsun Yakakent",
+    "province": "SAMSUN",
+    "district": "YAKAKENT",
+    "speedLimit": 110,
+    "lengthKm": 32,
+    "entry": {
+      "lat": 41.806099,
+      "lng": 35.172813
+    },
+    "exit": {
+      "lat": 41.645694,
+      "lng": 35.473281
+    }
+  },
+  {
+    "id": 1641,
+    "name": "Sinop Gerze / Sinop Merkez",
+    "province": "SİNOP",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 27,
+    "entry": {
+      "lat": 41.806215,
+      "lng": 35.172892
+    },
+    "exit": {
+      "lat": 41.993157,
+      "lng": 35.092396
+    }
+  },
+  {
+    "id": 1642,
+    "name": "Sinop Merkez / Sinop Gerze",
+    "province": "SİNOP",
+    "district": "GERZE",
+    "speedLimit": 110,
+    "lengthKm": 27,
+    "entry": {
+      "lat": 41.993115,
+      "lng": 35.092223
+    },
+    "exit": {
+      "lat": 41.806099,
+      "lng": 35.172813
+    }
+  },
+  {
+    "id": 1643,
+    "name": "Samsun Yakakent / Sinop Gerze",
+    "province": "SİNOP",
+    "district": "GERZE",
+    "speedLimit": 110,
+    "lengthKm": 32,
+    "entry": {
+      "lat": 41.645794,
+      "lng": 35.473321
+    },
+    "exit": {
+      "lat": 41.806215,
+      "lng": 35.172892
+    }
+  },
+  {
+    "id": 1645,
+    "name": "Erzincan Refahiye- Sivas İmranlı",
+    "province": "SİVAS",
+    "district": "İMRANLI",
+    "speedLimit": 110,
+    "lengthKm": 69,
+    "entry": {
+      "lat": 39.905003,
+      "lng": 38.780773
+    },
+    "exit": {
+      "lat": 39.870718,
+      "lng": 38.128528
+    }
+  },
+  {
+    "id": 1646,
+    "name": "Sivas Zara – Sivas İmranlı",
+    "province": "SİVAS",
+    "district": "İMRANLI",
+    "speedLimit": 110,
+    "lengthKm": 36,
+    "entry": {
+      "lat": 39.884679,
+      "lng": 37.730892
+    },
+    "exit": {
+      "lat": 39.870968,
+      "lng": 38.098448
+    }
+  },
+  {
+    "id": 1647,
+    "name": "Sivas Hafik- Sivas İmranlı",
+    "province": "SİVAS",
+    "district": "İMRANLI",
+    "speedLimit": 110,
+    "lengthKm": 73,
+    "entry": {
+      "lat": 39.837396,
+      "lng": 37.313758
+    },
+    "exit": {
+      "lat": 39.870968,
+      "lng": 38.098448
+    }
+  },
+  {
+    "id": 1651,
+    "name": "Sivas Zara – Sivas Hafik",
+    "province": "SİVAS",
+    "district": "HAFİK",
+    "speedLimit": 110,
+    "lengthKm": 38,
+    "entry": {
+      "lat": 39.884679,
+      "lng": 37.730892
+    },
+    "exit": {
+      "lat": 39.837514,
+      "lng": 37.313727
+    }
+  },
+  {
+    "id": 1652,
+    "name": "Sivas İmranlı- Sivas Hafik",
+    "province": "SİVAS",
+    "district": "HAFİK",
+    "speedLimit": 110,
+    "lengthKm": 75,
+    "entry": {
+      "lat": 39.871107,
+      "lng": 38.09851
+    },
+    "exit": {
+      "lat": 39.837514,
+      "lng": 37.313727
+    }
+  },
+  {
+    "id": 1654,
+    "name": "Sivas Hafik-Sivas Merkez (Erzincan)",
+    "province": "SİVAS",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 21,
+    "entry": {
+      "lat": 39.837514,
+      "lng": 37.313727
+    },
+    "exit": {
+      "lat": 39.789221,
+      "lng": 37.094533
+    }
+  },
+  {
+    "id": 1655,
+    "name": "Sivas Merkez (Erzincan) - Sivas Hafik",
+    "province": "SİVAS",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 21,
+    "entry": {
+      "lat": 39.789092,
+      "lng": 37.094667
+    },
+    "exit": {
+      "lat": 39.837396,
+      "lng": 37.313758
+    }
+  },
+  {
+    "id": 1662,
+    "name": "Sivas Yıldızeli – Sivas Merkez (Ankara)",
+    "province": "SİVAS",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 33,
+    "entry": {
+      "lat": 39.86481,
+      "lng": 36.642692
+    },
+    "exit": {
+      "lat": 39.721326,
+      "lng": 36.92001
+    }
+  },
+  {
+    "id": 1663,
+    "name": "Sivas Şarkışla- Sivas Merkez",
+    "province": "SİVAS",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 77,
+    "entry": {
+      "lat": 39.365974,
+      "lng": 36.423611
+    },
+    "exit": {
+      "lat": 39.728883,
+      "lng": 37.014194
+    }
+  },
+  {
+    "id": 1668,
+    "name": "Sivas Merkez-Sivas Şarkışla",
+    "province": "SİVAS",
+    "district": "ŞARKIŞLA",
+    "speedLimit": 110,
+    "lengthKm": 77,
+    "entry": {
+      "lat": 39.728924,
+      "lng": 37.014045
+    },
+    "exit": {
+      "lat": 39.366105,
+      "lng": 36.423546
+    }
+  },
+  {
+    "id": 1671,
+    "name": "Sivas Merkez (Ankara) - Sivas Yıldızeli",
+    "province": "SİVAS",
+    "district": "YILDIZELİ",
+    "speedLimit": 110,
+    "lengthKm": 33,
+    "entry": {
+      "lat": 39.721552,
+      "lng": 36.920003
+    },
+    "exit": {
+      "lat": 39.864884,
+      "lng": 36.64274
+    }
+  },
+  {
+    "id": 1672,
+    "name": "Yozgat Akdağmadeni - Sivas Yıldızeli",
+    "province": "SİVAS",
+    "district": "YILDIZELİ",
+    "speedLimit": 110,
+    "lengthKm": 69,
+    "entry": {
+      "lat": 39.678206,
+      "lng": 35.87131
+    },
+    "exit": {
+      "lat": 39.855368,
+      "lng": 36.543516
+    }
+  },
+  {
+    "id": 1673,
+    "name": "Sivas İmranlı – Sivas Zara",
+    "province": "SİVAS",
+    "district": "ZARA",
+    "speedLimit": 110,
+    "lengthKm": 36,
+    "entry": {
+      "lat": 39.871107,
+      "lng": 38.09851
+    },
+    "exit": {
+      "lat": 39.884562,
+      "lng": 37.73093
+    }
+  },
+  {
+    "id": 1674,
+    "name": "Sivas Hafik – Sivas Zara",
+    "province": "SİVAS",
+    "district": "ZARA",
+    "speedLimit": 110,
+    "lengthKm": 38,
+    "entry": {
+      "lat": 39.837396,
+      "lng": 37.313758
+    },
+    "exit": {
+      "lat": 39.884562,
+      "lng": 37.73093
+    }
+  },
+  {
+    "id": 1675,
+    "name": "ŞanlıUrfa Birecik / Şanlıurfa Merkez ",
+    "province": "ŞANLIURFA",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 67,
+    "entry": {
+      "lat": 37.031544,
+      "lng": 38.00322
+    },
+    "exit": {
+      "lat": 37.135543,
+      "lng": 38.705798
+    }
+  },
+  {
+    "id": 1677,
+    "name": "Şanlıurfa Hilvan / Şanlıurfa Merkez ",
+    "province": "ŞANLIURFA",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 39,
+    "entry": {
+      "lat": 37.570281,
+      "lng": 38.93952
+    },
+    "exit": {
+      "lat": 37.2698,
+      "lng": 38.795323
+    }
+  },
+  {
+    "id": 1679,
+    "name": "Şanlıurfa Akçakale / Şanlıurfa Merkez ",
+    "province": "ŞANLIURFA",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 30,
+    "entry": {
+      "lat": 36.750141,
+      "lng": 38.946857
+    },
+    "exit": {
+      "lat": 37.017994,
+      "lng": 38.886631
+    }
+  },
+  {
+    "id": 1680,
+    "name": "Şanlıurfa Merkez / Şanlıurfa Birecik",
+    "province": "ŞANLIURFA",
+    "district": "BİRECİK",
+    "speedLimit": 110,
+    "lengthKm": 67,
+    "entry": {
+      "lat": 37.135625,
+      "lng": 38.705898
+    },
+    "exit": {
+      "lat": 37.031695,
+      "lng": 38.003103
+    }
+  },
+  {
+    "id": 1682,
+    "name": "Diyarbakır Merkez / Şanlıurfa Siverek",
+    "province": "ŞANLIURFA",
+    "district": "SİVEREK",
+    "speedLimit": 110,
+    "lengthKm": 69,
+    "entry": {
+      "lat": 37.91236,
+      "lng": 40.095299
+    },
+    "exit": {
+      "lat": 37.749703,
+      "lng": 39.356646
+    }
+  },
+  {
+    "id": 1683,
+    "name": "Şanlıurfa Hilvan / Şanlıurfa Siverek",
+    "province": "ŞANLIURFA",
+    "district": "SİVEREK",
+    "speedLimit": 110,
+    "lengthKm": 31,
+    "entry": {
+      "lat": 37.604106,
+      "lng": 38.989585
+    },
+    "exit": {
+      "lat": 37.722382,
+      "lng": 39.289848
+    }
+  },
+  {
+    "id": 1684,
+    "name": "Şanlıurfa Merkez / Şanlıurfa Hilvan",
+    "province": "ŞANLIURFA",
+    "district": "HİLVAN",
+    "speedLimit": 110,
+    "lengthKm": 39,
+    "entry": {
+      "lat": 37.2698,
+      "lng": 38.795466
+    },
+    "exit": {
+      "lat": 37.570205,
+      "lng": 38.939655
+    }
+  },
+  {
+    "id": 1685,
+    "name": "Şanlıurfa Siverek / Şanlıurfa Hilvan",
+    "province": "ŞANLIURFA",
+    "district": "HİLVAN",
+    "speedLimit": 110,
+    "lengthKm": 31,
+    "entry": {
+      "lat": 37.722489,
+      "lng": 39.289673
+    },
+    "exit": {
+      "lat": 37.604217,
+      "lng": 38.989546
+    }
+  },
+  {
+    "id": 1687,
+    "name": "Şanlıurfa Merkez / Şanlıurfa Akçakale",
+    "province": "ŞANLIURFA",
+    "district": "AKÇAKALE",
+    "speedLimit": 110,
+    "lengthKm": 30,
+    "entry": {
+      "lat": 37.01797,
+      "lng": 38.886548
+    },
+    "exit": {
+      "lat": 36.750131,
+      "lng": 38.94659
+    }
+  },
+  {
+    "id": 1703,
+    "name": "Tekirdağ Saray-Tekirdağ Kapaklı",
+    "province": "TEKİRDAĞ",
+    "district": "KAPAKLI",
+    "speedLimit": 110,
+    "lengthKm": 10,
+    "entry": {
+      "lat": 41.429119,
+      "lng": 27.921331
+    },
+    "exit": {
+      "lat": 41.347509,
+      "lng": 27.959757
+    }
+  },
+  {
+    "id": 1708,
+    "name": "Tekirdağ Kapaklı -Tekirdağ Saray",
+    "province": "TEKİRDAĞ",
+    "district": "SARAY",
+    "speedLimit": 110,
+    "lengthKm": 10,
+    "entry": {
+      "lat": 41.34757,
+      "lng": 27.95991
+    },
+    "exit": {
+      "lat": 41.4291,
+      "lng": 27.921422
+    }
+  },
+  {
+    "id": 1715,
+    "name": "Trabzon Merkez/Trabzon Of",
+    "province": "TRABZON",
+    "district": "OF",
+    "speedLimit": 110,
+    "lengthKm": 48,
+    "entry": {
+      "lat": 40.996402,
+      "lng": 39.775609
+    },
+    "exit": {
+      "lat": 40.953546,
+      "lng": 40.281883
+    }
+  },
+  {
+    "id": 1716,
+    "name": "Rize İyidere/Trabzon Of",
+    "province": "TRABZON",
+    "district": "OF",
+    "speedLimit": 110,
+    "lengthKm": 6,
+    "entry": {
+      "lat": 40.990052,
+      "lng": 40.331226
+    },
+    "exit": {
+      "lat": 40.953629,
+      "lng": 40.281804
+    }
+  },
+  {
+    "id": 1717,
+    "name": "Trabzon Of /Trabzon Merkez",
+    "province": "TRABZON",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 48,
+    "entry": {
+      "lat": 40.953629,
+      "lng": 40.281804
+    },
+    "exit": {
+      "lat": 40.996456,
+      "lng": 39.775738
+    }
+  },
+  {
+    "id": 1718,
+    "name": "Uşak Merkez (İzmir Yolu) – Uşak Merkez (Ankara Yolu) ",
+    "province": "UŞAK",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 15,
+    "entry": {
+      "lat": 38.674704,
+      "lng": 29.340367
+    },
+    "exit": {
+      "lat": 38.676488,
+      "lng": 29.504216
+    }
+  },
+  {
+    "id": 1720,
+    "name": "Uşak Merkez (Ankara Yolu) – Uşak Merkez (İzmir Yolu)",
+    "province": "UŞAK",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 15,
+    "entry": {
+      "lat": 38.676613,
+      "lng": 29.504238
+    },
+    "exit": {
+      "lat": 38.674704,
+      "lng": 29.340367
+    }
+  },
+  {
+    "id": 1724,
+    "name": "Manisa Kula – Uşak Merkez (İzmir Yolu)  ",
+    "province": "UŞAK",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 67,
+    "entry": {
+      "lat": 38.547084,
+      "lng": 28.670071
+    },
+    "exit": {
+      "lat": 38.674593,
+      "lng": 29.340344
+    }
+  },
+  {
+    "id": 1728,
+    "name": "Van Merkez-Van Gevaş",
+    "province": "VAN",
+    "district": "GEVAŞ",
+    "speedLimit": 110,
+    "lengthKm": 10,
+    "entry": {
+      "lat": 38.397883,
+      "lng": 43.196137
+    },
+    "exit": {
+      "lat": 38.316865,
+      "lng": 43.173606
+    }
+  },
+  {
+    "id": 1732,
+    "name": "Van Gevaş-Van Merkez",
+    "province": "VAN",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 10,
+    "entry": {
+      "lat": 38.316744,
+      "lng": 43.173672
+    },
+    "exit": {
+      "lat": 38.397777,
+      "lng": 43.196255
+    }
+  },
+  {
+    "id": 1734,
+    "name": "Kırıkkale Balışeyh - Yozgat Merkez",
+    "province": "YOZGAT",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 113,
+    "entry": {
+      "lat": 39.915081,
+      "lng": 33.742789
+    },
+    "exit": {
+      "lat": 39.807361,
+      "lng": 34.770578
+    }
+  },
+  {
+    "id": 1735,
+    "name": "Sivas Yıldızeli – Yozgat Akdağmadeni",
+    "province": "YOZGAT",
+    "district": "AKDAĞMADENİ",
+    "speedLimit": 110,
+    "lengthKm": 69,
+    "entry": {
+      "lat": 39.855423,
+      "lng": 36.543448
+    },
+    "exit": {
+      "lat": 39.678197,
+      "lng": 35.871194
+    }
+  },
+  {
+    "id": 1736,
+    "name": "Yozgat Sorgun- Yozgat Akdağmadeni",
+    "province": "YOZGAT",
+    "district": "AKDAĞMADENİ",
+    "speedLimit": 110,
+    "lengthKm": 64,
+    "entry": {
+      "lat": 39.798544,
+      "lng": 35.222961
+    },
+    "exit": {
+      "lat": 39.678206,
+      "lng": 35.87131
+    }
+  },
+  {
+    "id": 1740,
+    "name": "Yozgat Sorgun – Yozgat Merkez",
+    "province": "YOZGAT",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 27,
+    "entry": {
+      "lat": 39.814446,
+      "lng": 35.136789
+    },
+    "exit": {
+      "lat": 39.828341,
+      "lng": 34.847404
+    }
+  },
+  {
+    "id": 1742,
+    "name": "Yozgat Akdağmadeni – Yozgat Sorgun",
+    "province": "YOZGAT",
+    "district": "SORGUN",
+    "speedLimit": 110,
+    "lengthKm": 65,
+    "entry": {
+      "lat": 39.678197,
+      "lng": 35.871194
+    },
+    "exit": {
+      "lat": 39.798656,
+      "lng": 35.223082
+    }
+  },
+  {
+    "id": 1743,
+    "name": "Yozgat Merkez- Yozgat Sorgun",
+    "province": "YOZGAT",
+    "district": "SORGUN",
+    "speedLimit": 110,
+    "lengthKm": 27,
+    "entry": {
+      "lat": 39.828237,
+      "lng": 34.847401
+    },
+    "exit": {
+      "lat": 39.814321,
+      "lng": 35.136722
+    }
+  },
+  {
+    "id": 1744,
+    "name": "Bartın Merkez / Zonguldak Merkez",
+    "province": "ZONGULDAK",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 77,
+    "entry": {
+      "lat": 41.61479,
+      "lng": 32.323256
+    },
+    "exit": {
+      "lat": 41.442944,
+      "lng": 31.831277
+    }
+  },
+  {
+    "id": 1746,
+    "name": "Bolu Mengen / Zonguldak Devrek",
+    "province": "ZONGULDAK",
+    "district": "DEVREK",
+    "speedLimit": 110,
+    "lengthKm": 35,
+    "entry": {
+      "lat": 40.949141,
+      "lng": 32.081253
+    },
+    "exit": {
+      "lat": 41.207878,
+      "lng": 31.954039
+    }
+  },
+  {
+    "id": 1748,
+    "name": "Düzce Akçakoca / Zonguldak Alaplı",
+    "province": "ZONGULDAK",
+    "district": "ALAPLI",
+    "speedLimit": 110,
+    "lengthKm": 20,
+    "entry": {
+      "lat": 41.08592,
+      "lng": 31.177111
+    },
+    "exit": {
+      "lat": 41.174649,
+      "lng": 31.376303
+    }
+  },
+  {
+    "id": 1749,
+    "name": "Musalı Sokak kesişimi (Başlangıç)-Mehmet Özhaseki Bulvarı-Yuvacık Sokak kesişimi (Bitiş)",
+    "province": "KAYSERİ",
+    "district": "MELİKGAZİ",
+    "speedLimit": 70,
+    "lengthKm": 5,
+    "entry": {
+      "lat": 38.637467,
+      "lng": 35.51672
+    },
+    "exit": {
+      "lat": 38.681939,
+      "lng": 35.49837
+    }
+  },
+  {
+    "id": 1754,
+    "name": "TAŞOCAKLARI YOL AYRIMI (Başlangıç)-D-100 KARAYOLU-ÖZYAPI BETON ÖNÜ (Bitiş)",
+    "province": "KOCAELİ",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 4,
+    "entry": {
+      "lat": 40.778002,
+      "lng": 29.646864
+    },
+    "exit": {
+      "lat": 40.778236,
+      "lng": 29.68978
+    }
+  },
+  {
+    "id": 1755,
+    "name": "ÖZYAPI BETON ÖNÜ (Başlangıç)-D-100 KARAYOLU- TAŞOCAKLARI YOL AYRIMI(Bitiş)",
+    "province": "KOCAELİ",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 4,
+    "entry": {
+      "lat": 40.778403,
+      "lng": 29.689292
+    },
+    "exit": {
+      "lat": 40.778094,
+      "lng": 29.646567
+    }
+  },
+  {
+    "id": 1758,
+    "name": "Çocuk Parkı Afyon İst. Giriş (Başlangıç)- D-300 Karayolu Konya-Afyonkarahisar Yolu- Başkanın Yeri Afyon İst. Çıkış (Bitiş)",
+    "province": "AFYONKARAHİSAR",
+    "district": "ÇAY",
+    "speedLimit": 110,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 38.597873,
+      "lng": 31.0239
+    },
+    "exit": {
+      "lat": 38.599011,
+      "lng": 31.013359
+    }
+  },
+  {
+    "id": 1759,
+    "name": "Başkanın Yeri Afyon İst. Çıkış (Başlangıç)- D-300 Karayolu Konya-Afyonkarahisar Yolu-  Çocuk Parkı Afyon İst. Giriş(Bitiş)",
+    "province": "AFYONKARAHİSAR",
+    "district": "ÇAY",
+    "speedLimit": 110,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 38.598874,
+      "lng": 31.01336
+    },
+    "exit": {
+      "lat": 38.597745,
+      "lng": 31.023868
+    }
+  },
+  {
+    "id": 1760,
+    "name": "Paşaköy Kavşağı (Başlangıç)-D/100-12 DEVLET YOLU (Ankara Yönü)-Çamkent Kavşağı (Bitiş)",
+    "province": "BOLU",
+    "district": "MERKEZ",
+    "speedLimit": 70,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 40.733195,
+      "lng": 31.572595
+    },
+    "exit": {
+      "lat": 40.734953,
+      "lng": 31.583488
+    }
+  },
+  {
+    "id": 1761,
+    "name": "Çamkent Kavşağı (Başlangıç)-D/100-12 DEVLET YOLU (Ankara Yönü)-Paşaköy Kavşağı(Bitiş)",
+    "province": "BOLU",
+    "district": "MERKEZ",
+    "speedLimit": 70,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 40.73509,
+      "lng": 31.583454
+    },
+    "exit": {
+      "lat": 40.733355,
+      "lng": 31.572559
+    }
+  },
+  {
+    "id": 1762,
+    "name": "Tuğay Kavşağı (Başlangıç)-D/100-12 DEVLET YOLU (Ankara Yönü)-Büyüksu Köprüsü(Bitiş)",
+    "province": "BOLU",
+    "district": "MERKEZ",
+    "speedLimit": 70,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 40.737656,
+      "lng": 31.66069
+    },
+    "exit": {
+      "lat": 40.737719,
+      "lng": 31.676501
+    }
+  },
+  {
+    "id": 1763,
+    "name": "Büyüksu Köprüsü (Başlangıç)-D/100-12 DEVLET YOLU (Ankara Yönü) Tuğay Kavşağı (Bitiş)",
+    "province": "BOLU",
+    "district": "MERKEZ",
+    "speedLimit": 70,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 40.737861,
+      "lng": 31.676515
+    },
+    "exit": {
+      "lat": 40.737802,
+      "lng": 31.660668
+    }
+  },
+  {
+    "id": 1768,
+    "name": "D300-09 Konya-Afyonkarahisar İstikameti km 26 (Başlanğıç)-DEREÇİNE-D300-09 Konya-Afyonkarahisar İstikameti km 24(Bitiş)",
+    "province": "AFYONKARAHİSAR",
+    "district": "DEREÇİNE",
+    "speedLimit": 110,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 38.494351,
+      "lng": 31.272647
+    },
+    "exit": {
+      "lat": 38.503913,
+      "lng": 31.264918
+    }
+  },
+  {
+    "id": 1769,
+    "name": "D300-09 Afyonkarahisar-Konya İstikameti km 24(Başlanğıç)-DEREÇİNE-D300-09 Afyonkarahisar -Konya İstikameti km 26(Bitiş)",
+    "province": "AFYONKARAHİSAR",
+    "district": "DEREÇİNE",
+    "speedLimit": 110,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 38.503806,
+      "lng": 31.264681
+    },
+    "exit": {
+      "lat": 38.494207,
+      "lng": 31.272396
+    }
+  },
+  {
+    "id": 1776,
+    "name": "Uluyayla Kavşağı(Başlangıç)-Yeni İstanbul Caddesi-Aydınlık Kavşağı(Bitiş)",
+    "province": "KONYA",
+    "district": "MERKEZ",
+    "speedLimit": 70,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 37.915111,
+      "lng": 32.505284
+    },
+    "exit": {
+      "lat": 37.905913,
+      "lng": 32.495716
+    }
+  },
+  {
+    "id": 1777,
+    "name": "Uluyayla Kavşağı(Başlangıç)-Yeni İstanbul Caddesi-Koyuncu Kavşağı(Bitiş)",
+    "province": "KONYA",
+    "district": "MERKEZ",
+    "speedLimit": 70,
+    "lengthKm": 2,
+    "entry": {
+      "lat": 37.915111,
+      "lng": 32.505284
+    },
+    "exit": {
+      "lat": 37.90108,
+      "lng": 32.491537
+    }
+  },
+  {
+    "id": 1778,
+    "name": "Uluyayla Kavşağı(Başlangıç)-Çevre Yolu Caddesi-Sille Kavşağı(Bitiş)",
+    "province": "KONYA",
+    "district": "MERKEZ",
+    "speedLimit": 70,
+    "lengthKm": 3,
+    "entry": {
+      "lat": 37.915111,
+      "lng": 32.505284
+    },
+    "exit": {
+      "lat": 37.89356,
+      "lng": 32.479278
+    }
+  },
+  {
+    "id": 1779,
+    "name": "Uluyayla Kavşağı(Başlangıç)-Çevre Yolu Caddesi-Şefikcan Kavşağı(Bitiş)",
+    "province": "KONYA",
+    "district": "MERKEZ",
+    "speedLimit": 70,
+    "lengthKm": 5,
+    "entry": {
+      "lat": 37.915111,
+      "lng": 32.505284
+    },
+    "exit": {
+      "lat": 37.889644,
+      "lng": 32.464534
+    }
+  },
+  {
+    "id": 1780,
+    "name": "Şefikcan Kavşağı(Başlangıç)-Çevre Yolu Caddesi-Sille Kavşağı(Bitiş)",
+    "province": "KONYA",
+    "district": "MERKEZ",
+    "speedLimit": 70,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 37.889488,
+      "lng": 32.464665
+    },
+    "exit": {
+      "lat": 37.89181,
+      "lng": 32.47456
+    }
+  },
+  {
+    "id": 1781,
+    "name": "Şefikcan Kavşağı(Başlangıç)-Çevre Yolu Caddesi-Koyuncu Kavşağı(Bitiş)",
+    "province": "KONYA",
+    "district": "MERKEZ",
+    "speedLimit": 70,
+    "lengthKm": 2,
+    "entry": {
+      "lat": 37.889488,
+      "lng": 32.464665
+    },
+    "exit": {
+      "lat": 37.899164,
+      "lng": 32.488282
+    }
+  },
+  {
+    "id": 1782,
+    "name": "Şefikcan Kavşağı(Başlangıç)-Yeni İstanbul Caddesi-AydınlıkKavşağı(Bitiş)",
+    "province": "KONYA",
+    "district": "MERKEZ",
+    "speedLimit": 70,
+    "lengthKm": 3,
+    "entry": {
+      "lat": 37.889488,
+      "lng": 32.464665
+    },
+    "exit": {
+      "lat": 37.902465,
+      "lng": 32.494034
+    }
+  },
+  {
+    "id": 1783,
+    "name": "Şefikcan Kavşağı(Başlangıç)-Yeni İstanbul Caddesi-UluyaylaKavşağı(Bitiş)",
+    "province": "KONYA",
+    "district": "MERKEZ",
+    "speedLimit": 70,
+    "lengthKm": 5,
+    "entry": {
+      "lat": 37.889488,
+      "lng": 32.464665
+    },
+    "exit": {
+      "lat": 37.914979,
+      "lng": 32.505446
+    }
+  },
+  {
+    "id": 1788,
+    "name": "Havalimanı Kavşağı(Başlangıç)-Ankara Yolu Caddesi-Aksaray Kavşağı-1(Bitiş)",
+    "province": "KONYA",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 5,
+    "entry": {
+      "lat": 37.981726,
+      "lng": 32.586462
+    },
+    "exit": {
+      "lat": 37.950433,
+      "lng": 32.551711
+    }
+  },
+  {
+    "id": 1789,
+    "name": "Havalimanı Kavşağı(Başlangıç)-Ankara Yolu Caddesi-Aksaray Kavşağı-2(Bitiş)",
+    "province": "KONYA",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 5,
+    "entry": {
+      "lat": 37.981726,
+      "lng": 32.586462
+    },
+    "exit": {
+      "lat": 37.948417,
+      "lng": 32.550422
+    }
+  },
+  {
+    "id": 1790,
+    "name": "Havalimanı Kavşağı(Başlangıç)-Ankara Yolu Caddesi-Gülistan Kavşağı-1(Bitiş)",
+    "province": "KONYA",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 6,
+    "entry": {
+      "lat": 37.981726,
+      "lng": 32.586462
+    },
+    "exit": {
+      "lat": 37.939802,
+      "lng": 32.541487
+    }
+  },
+  {
+    "id": 1791,
+    "name": "Havalimanı Kavşağı(Başlangıç)-Ankara Yolu Caddesi-Kunduracılar Kavşağı-1(Bitiş)",
+    "province": "KONYA",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 8,
+    "entry": {
+      "lat": 37.981726,
+      "lng": 32.586462
+    },
+    "exit": {
+      "lat": 37.929675,
+      "lng": 32.531586
+    }
+  },
+  {
+    "id": 1792,
+    "name": "Havalimanı Kavşağı(Başlangıç)-Ankara Yolu Caddesi-Büsan Kavşağı-1(Bitiş)",
+    "province": "KONYA",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 9,
+    "entry": {
+      "lat": 37.981726,
+      "lng": 32.586462
+    },
+    "exit": {
+      "lat": 37.921512,
+      "lng": 32.523582
+    }
+  },
+  {
+    "id": 1793,
+    "name": "Havalimanı Kavşağı(Başlangıç)-Ankara Yolu Caddesi-Adana Köprülü Kavşaığı-1(Bitiş)",
+    "province": "KONYA",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 9,
+    "entry": {
+      "lat": 37.981726,
+      "lng": 32.586462
+    },
+    "exit": {
+      "lat": 37.916682,
+      "lng": 32.519479
+    }
+  },
+  {
+    "id": 1794,
+    "name": "Adana Köprülü Kavşaığı(Başlangıç)-Ankara Yolu Caddesi-Hüdai Kavşağı(Bitiş)-1(Bitiş)",
+    "province": "KONYA",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 37.916581,
+      "lng": 32.519686
+    },
+    "exit": {
+      "lat": 37.920405,
+      "lng": 32.523051
+    }
+  },
+  {
+    "id": 1795,
+    "name": "Adana Köprülü Kavşaığı(Başlangıç)-Ankara Yolu Caddesi-Gülistan Kavşağı-(Bitiş)",
+    "province": "KONYA",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 3,
+    "entry": {
+      "lat": 37.916581,
+      "lng": 32.519686
+    },
+    "exit": {
+      "lat": 37.93916,
+      "lng": 32.541407
+    }
+  },
+  {
+    "id": 1796,
+    "name": "Adana Köprülü Kavşaığı(Başlangıç)-Ankara Yolu Caddesi-Aksaray Kavşağı-3(Bitiş)",
+    "province": "KONYA",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 4,
+    "entry": {
+      "lat": 37.916581,
+      "lng": 32.519686
+    },
+    "exit": {
+      "lat": 37.948146,
+      "lng": 32.551361
+    }
+  },
+  {
+    "id": 1797,
+    "name": "Adana Köprülü Kavşaığı(Başlangıç)-Ankara Yolu Caddesi-Aksaray Kavşağı-4(Bitiş)",
+    "province": "KONYA",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 5,
+    "entry": {
+      "lat": 37.916581,
+      "lng": 32.519686
+    },
+    "exit": {
+      "lat": 37.950515,
+      "lng": 32.553919
+    }
+  },
+  {
+    "id": 1798,
+    "name": "Adana Köprülü Kavşaığı(Başlangıç)-Ankara Yolu Caddesi-Havalimanı Kavşağı(Bitiş)",
+    "province": "KONYA",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 9,
+    "entry": {
+      "lat": 37.916581,
+      "lng": 32.519686
+    },
+    "exit": {
+      "lat": 37.981616,
+      "lng": 32.58661
+    }
+  },
+  {
+    "id": 1799,
+    "name": "Aksaray Kavşağı-(Başlangıç)-Ankara Yolu Caddesi-Havalimanı Kavşağı(Bitiş)",
+    "province": "KONYA",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 5,
+    "entry": {
+      "lat": 37.950041,
+      "lng": 32.555465
+    },
+    "exit": {
+      "lat": 37.981616,
+      "lng": 32.58661
+    }
+  },
+  {
+    "id": 1800,
+    "name": "Aksaray Kavşağı-(Başlangıç)-Ankara Yolu Caddesi-Havalimanı Kavşağı(Bitiş)",
+    "province": "KONYA",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 5,
+    "entry": {
+      "lat": 37.949076,
+      "lng": 32.552194
+    },
+    "exit": {
+      "lat": 37.981616,
+      "lng": 32.58661
+    }
+  },
+  {
+    "id": 1801,
+    "name": "Tümosan Kavşağı-(Başlangıç)-Aksaray Çevre Yolu Caddesi-Organize Kavşağı(Bitiş)",
+    "province": "KONYA",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 2,
+    "entry": {
+      "lat": 37.955674,
+      "lng": 32.593531
+    },
+    "exit": {
+      "lat": 37.958326,
+      "lng": 32.610715
+    }
+  },
+  {
+    "id": 1802,
+    "name": "Organize Kavşağı-(Başlangıç)-Aksaray Çevre Yolu Caddesi-Tümosan Kavşağı(Bitiş)",
+    "province": "KONYA",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 2,
+    "entry": {
+      "lat": 37.958473,
+      "lng": 32.610688
+    },
+    "exit": {
+      "lat": 37.955815,
+      "lng": 32.593511
+    }
+  },
+  {
+    "id": 1813,
+    "name": "E80-ALİŞİNOĞLU (Başlangıç)-SAMSUN Yolu - E80-OPET (Bitiş)",
+    "province": "AMASYA ",
+    "district": "MERZİFON",
+    "speedLimit": 110,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 40.860699,
+      "lng": 35.482578
+    },
+    "exit": {
+      "lat": 40.865363,
+      "lng": 35.491264
+    }
+  },
+  {
+    "id": 1814,
+    "name": "E80-OPET  (Başlangıç)- SAMSUN Yolu -E80-ALİŞİNOĞLU (Bitiş)",
+    "province": "AMASYA ",
+    "district": "MERZİFON",
+    "speedLimit": 110,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 40.865474,
+      "lng": 35.491163
+    },
+    "exit": {
+      "lat": 40.860814,
+      "lng": 35.48247
+    }
+  },
+  {
+    "id": 1822,
+    "name": "Yarbaşı (Başlangıç)-ADIYAMAN GÖLBAŞI YOLU - Türkiye Petrolleri Önü(Bitiş)",
+    "province": "ADIYAMAN ",
+    "district": "GÖLBAŞI",
+    "speedLimit": 70,
+    "lengthKm": 2,
+    "entry": {
+      "lat": 37.776024,
+      "lng": 37.666139
+    },
+    "exit": {
+      "lat": 37.781455,
+      "lng": 37.649483
+    }
+  },
+  {
+    "id": 1823,
+    "name": "Türkiye Petrolleri Önü (Başlangıç)-ADIYAMAN GÖLBAŞI YOLU -Yarbaşı (Bitiş)",
+    "province": "ADIYAMAN ",
+    "district": "GÖLBAŞI",
+    "speedLimit": 70,
+    "lengthKm": 2,
+    "entry": {
+      "lat": 37.781375,
+      "lng": 37.649408
+    },
+    "exit": {
+      "lat": 37.775953,
+      "lng": 37.666101
+    }
+  },
+  {
+    "id": 1824,
+    "name": "Ceza Evi Kavşagı (Başlangıç)-GÖLBAŞI KAHRAMANMARAŞ YOLU-Total Petrol (Bitiş)",
+    "province": "ADIYAMAN ",
+    "district": "GÖLBAŞI",
+    "speedLimit": 70,
+    "lengthKm": 2,
+    "entry": {
+      "lat": 37.778392,
+      "lng": 37.628643
+    },
+    "exit": {
+      "lat": 37.772392,
+      "lng": 37.611634
+    }
+  },
+  {
+    "id": 1825,
+    "name": "Total Petrol (Başlangıç)-GÖLBAŞI KAHRAMANMARAŞ YOLU-Ceza Evi KavşagıBitiş)",
+    "province": "ADIYAMAN ",
+    "district": "GÖLBAŞI",
+    "speedLimit": 70,
+    "lengthKm": 2,
+    "entry": {
+      "lat": 37.772302,
+      "lng": 37.611688
+    },
+    "exit": {
+      "lat": 37.77829,
+      "lng": 37.628695
+    }
+  },
+  {
+    "id": 1830,
+    "name": "D/100-19 48km (Başlangıç)-AMASYA ERZURUM YOLU - D/100-19 49km (Bitiş)",
+    "province": "AMASYA ",
+    "district": "TAŞOVA",
+    "speedLimit": 82,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 40.753198,
+      "lng": 36.333328
+    },
+    "exit": {
+      "lat": 40.752005,
+      "lng": 36.341892
+    }
+  },
+  {
+    "id": 1831,
+    "name": "D/100-19 47km (Başlangıç)-AMASYA ERZURUM YOLU - D/100-19 45km (Bitiş)",
+    "province": "AMASYA ",
+    "district": "TAŞOVA",
+    "speedLimit": 82,
+    "lengthKm": 2,
+    "entry": {
+      "lat": 40.758016,
+      "lng": 36.316764
+    },
+    "exit": {
+      "lat": 40.757827,
+      "lng": 36.302373
+    }
+  },
+  {
+    "id": 1834,
+    "name": "Erbaa Başaran Market Deposu önü (Başlangıç)-D-100 Devlet Yolu-Niksar istikameti Çıkışı (Bitiş)",
+    "province": "TOKAT",
+    "district": "ERBAA",
+    "speedLimit": 70,
+    "lengthKm": 2,
+    "entry": {
+      "lat": 40.672934,
+      "lng": 36.603985
+    },
+    "exit": {
+      "lat": 40.669338,
+      "lng": 36.623619
+    }
+  },
+  {
+    "id": 1835,
+    "name": "TAŞOVA İST.  (Başlangıç)-D-100 Devlet Yolu-TAŞOVA İST.  (Bitiş)",
+    "province": "TOKAT",
+    "district": "ERBAA",
+    "speedLimit": 110,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 40.682783,
+      "lng": 36.531696
+    },
+    "exit": {
+      "lat": 40.688589,
+      "lng": 36.51671
+    }
+  },
+  {
+    "id": 1836,
+    "name": "Bölcek kavşağı (Başlangıç)-D-230 DEVLET YOLU-DPÜ Merkez Kampüs (Bitiş)",
+    "province": "KÜTAHYA",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 2,
+    "entry": {
+      "lat": 39.475488,
+      "lng": 29.909323
+    },
+    "exit": {
+      "lat": 39.46135,
+      "lng": 29.927075
+    }
+  },
+  {
+    "id": 1837,
+    "name": "DPÜ Merkez Kampüs (Başlangıç) -D-230 DEVLET YOLU-Bölcek kavşağı (Bitiş)",
+    "province": "KÜTAHYA",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 2,
+    "entry": {
+      "lat": 39.461446,
+      "lng": 29.927168
+    },
+    "exit": {
+      "lat": 39.475563,
+      "lng": 29.90945
+    }
+  },
+  {
+    "id": 1844,
+    "name": "Küçüksanayi Kavşağı (Başlangıç)-ELAZIĞ BİNGÖL YOLU-Organize sanayi Kavşağı (Bitiş)",
+    "province": "ELAZIĞ",
+    "district": "AKÇAKİRAZ",
+    "speedLimit": 82,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 38.623271,
+      "lng": 39.277234
+    },
+    "exit": {
+      "lat": 38.61776,
+      "lng": 39.287929
+    }
+  },
+  {
+    "id": 1845,
+    "name": "Organize sanayi Kavşağı(Başlangıç)-ELAZIĞ BİNGÖL YOLU- Küçüksanayi Kavşağı (Bitiş)",
+    "province": "ELAZIĞ",
+    "district": "AKÇAKİRAZ",
+    "speedLimit": 82,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 38.617849,
+      "lng": 39.28801
+    },
+    "exit": {
+      "lat": 38.623395,
+      "lng": 39.277347
+    }
+  },
+  {
+    "id": 1848,
+    "name": "Çadır Restoran Kavşağı (Başlangıç)- SAMSUN - ANKARA YOLU E95 DEVLET KARAYOLU-Ahullu Kavşağı (Bitiş)",
+    "province": "SAMSUN",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 7,
+    "entry": {
+      "lat": 41.242269,
+      "lng": 36.168902
+    },
+    "exit": {
+      "lat": 41.290438,
+      "lng": 36.207099
+    }
+  },
+  {
+    "id": 1849,
+    "name": "Ahullu Kavşağı(Başlangıç)- SAMSUN - ANKARA YOLU E95 DEVLET KARAYOLU- Çadır Restoran Kavşağı (Bitiş)",
+    "province": "SAMSUN",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 7,
+    "entry": {
+      "lat": 41.290561,
+      "lng": 36.206985
+    },
+    "exit": {
+      "lat": 41.242381,
+      "lng": 36.168772
+    }
+  },
+  {
+    "id": 1850,
+    "name": "Bafra Bölge Trf. İst. Kavşağı (Başlangıç)- SİNOP YOLU D010 DKY-Bafra Kolay Kavşağı (Bitiş)",
+    "province": "SAMSUN",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 7,
+    "entry": {
+      "lat": 41.602109,
+      "lng": 35.79829
+    },
+    "exit": {
+      "lat": 41.572601,
+      "lng": 35.868938
+    }
+  },
+  {
+    "id": 1851,
+    "name": "Bafra Kolay Kavşağı(Başlangıç)- SİNOP YOLU D010 DKY- Bafra Bölge Trf. İst. Kavşağı (Bitiş)",
+    "province": "SAMSUN",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 8,
+    "entry": {
+      "lat": 41.572702,
+      "lng": 35.869002
+    },
+    "exit": {
+      "lat": 41.602221,
+      "lng": 35.79826
+    }
+  },
+  {
+    "id": 1852,
+    "name": "Turgut ÖZAL KYK Kavşağı (Başlangıç)- ATATÜRK BULVARI  D010 DKY-Beyaz Saray Düğün Salonu Kavşağı (Bitiş)",
+    "province": "SAMSUN",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 41.3829,
+      "lng": 36.212919
+    },
+    "exit": {
+      "lat": 41.387728,
+      "lng": 36.205522
+    }
+  },
+  {
+    "id": 1853,
+    "name": "Beyaz Saray Düğün Salonu Kavşağı(Başlangıç)- ATATÜRK BULVARI  D010 DKY- Turgut ÖZAL KYK Kavşağı (Bitiş)",
+    "province": "SAMSUN",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 41.38764,
+      "lng": 36.205419
+    },
+    "exit": {
+      "lat": 41.382812,
+      "lng": 36.212819
+    }
+  },
+  {
+    "id": 1856,
+    "name": "DLH Kavşağı  (Başlangıç)- ATATÜRK BULVARI -Kenan ŞARA Köprüsü (Bitiş)",
+    "province": "SAMSUN",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 41.313602,
+      "lng": 36.336225
+    },
+    "exit": {
+      "lat": 41.319051,
+      "lng": 36.329547
+    }
+  },
+  {
+    "id": 1857,
+    "name": "Karayolları Kavşağı  (Başlangıç)- ATATÜRK BULVARI -DLH Kavşağ (Bitiş)",
+    "province": "SAMSUN",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 3,
+    "entry": {
+      "lat": 41.323582,
+      "lng": 36.309606
+    },
+    "exit": {
+      "lat": 41.313582,
+      "lng": 36.336034
+    }
+  },
+  {
+    "id": 1871,
+    "name": "Leodikya Kavşağı (Başlangıç)-Denizli-Aydın Çevre Yolu-Zorlu Kavşağı (Bitiş)",
+    "province": "DENİZLİ",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 7,
+    "entry": {
+      "lat": 37.834684,
+      "lng": 29.093556
+    },
+    "exit": {
+      "lat": 37.878558,
+      "lng": 29.031051
+    }
+  },
+  {
+    "id": 1872,
+    "name": "Zorlu Kavşağı(Başlangıç)-Denizli-Aydın Çevre Yolu- Leodikya Kavşağı (Bitiş)",
+    "province": "DENİZLİ",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 7,
+    "entry": {
+      "lat": 37.879133,
+      "lng": 29.025855
+    },
+    "exit": {
+      "lat": 37.834542,
+      "lng": 29.093508
+    }
+  },
+  {
+    "id": 1885,
+    "name": "Özgür Mobilya  (Başlangıç)- KARASU CADDESİ-Amasya Otogarı (Bitiş)",
+    "province": "AMASYA ",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 3,
+    "entry": {
+      "lat": 40.67491,
+      "lng": 35.828265
+    },
+    "exit": {
+      "lat": 40.696874,
+      "lng": 35.811443
+    }
+  },
+  {
+    "id": 1886,
+    "name": "Amasya Otogarı (Başlangıç)- KARASU CADDESİ-Özgür Mobilya  (Bitiş)",
+    "province": "AMASYA ",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 2,
+    "entry": {
+      "lat": 40.696784,
+      "lng": 35.811339
+    },
+    "exit": {
+      "lat": 40.680734,
+      "lng": 35.824192
+    }
+  },
+  {
+    "id": 1899,
+    "name": "BİNEVLER KAVŞAĞI GİRİŞ NOKTASI(Başlangıç)-ÜNİVERSİTE BULVARI-ÇEVİK KUVVET KAVŞAĞI ÇIKIŞ NOKTASI(Bitiş)",
+    "province": "GAZİANTEP",
+    "district": "MERKEZ",
+    "speedLimit": 70,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 37.050972,
+      "lng": 37.334043
+    },
+    "exit": {
+      "lat": 37.047178,
+      "lng": 37.329399
+    }
+  },
+  {
+    "id": 1900,
+    "name": "ÇEVİK KUVVET KAVŞAĞIGİRİŞ NOKTASI(Başlangıç)-ÜNİVERSİTE BULVARI- BİNEVLER KAVŞAĞI ÇIKIŞ NOKTASI(Bitiş)",
+    "province": "GAZİANTEP",
+    "district": "MERKEZ",
+    "speedLimit": 70,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 37.046852,
+      "lng": 37.329155
+    },
+    "exit": {
+      "lat": 37.051531,
+      "lng": 37.334873
+    }
+  },
+  {
+    "id": 1907,
+    "name": "TURGUT ÖZAL KÖPRÜLÜ KAVŞAĞI GİRİŞ NOKTASI(Başlangıç)-D-400 KARAYOLU ÜZERİ-ÇİMENTO KAVŞAĞI ÇIKIŞ NOKTASI(Bitiş)",
+    "province": "GAZİANTEP",
+    "district": "MERKEZ",
+    "speedLimit": 80,
+    "lengthKm": 4,
+    "entry": {
+      "lat": 37.081806,
+      "lng": 37.418423
+    },
+    "exit": {
+      "lat": 37.075497,
+      "lng": 37.376797
+    }
+  },
+  {
+    "id": 1908,
+    "name": "ÇİMENTO KAVŞAĞIGİRİŞ NOKTASI(Başlangıç)-D-400 KARAYOLU ÜZERİ- TURGUT ÖZAL KÖPRÜLÜ KAVŞAĞI ÇIKIŞ NOKTASI(Bitiş)",
+    "province": "GAZİANTEP",
+    "district": "MERKEZ",
+    "speedLimit": 80,
+    "lengthKm": 4,
+    "entry": {
+      "lat": 37.075382,
+      "lng": 37.376589
+    },
+    "exit": {
+      "lat": 37.081715,
+      "lng": 37.418551
+    }
+  },
+  {
+    "id": 1909,
+    "name": "HASTANE KAVŞAĞI ÇIKIŞ(Başlangıç)-ÇANAKKALE YOLU-18 MART HATİME ANA ULU CAMİİ MEVKİİ(Bitiş)",
+    "province": "ÇANAKKALE",
+    "district": "KEPEZ",
+    "speedLimit": 70,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 40.101396,
+      "lng": 26.404383
+    },
+    "exit": {
+      "lat": 40.10925,
+      "lng": 26.407765
+    }
+  },
+  {
+    "id": 1910,
+    "name": "KOÇTAŞ MEVKİİ(Başlangıç)-ÇANAKKALE YOLU-18 MART HATİME ANA ULU CAMİİ MEVKİİ(Bitiş)",
+    "province": "ÇANAKKALE",
+    "district": "KEPEZ",
+    "speedLimit": 70,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 40.097005,
+      "lng": 26.402611
+    },
+    "exit": {
+      "lat": 40.10925,
+      "lng": 26.407765
+    }
+  },
+  {
+    "id": 1911,
+    "name": " DARDANEL FABRİKA MEVKİİ (Başlangıç)-ÇANAKKALE YOLU-KOÇTAŞ MEVKİİ(Bitiş)",
+    "province": "ÇANAKKALE",
+    "district": "KEPEZ",
+    "speedLimit": 70,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 40.104922,
+      "lng": 26.405411
+    },
+    "exit": {
+      "lat": 40.101451,
+      "lng": 26.404147
+    }
+  },
+  {
+    "id": 1912,
+    "name": "Galericiler sitesi Önü( Başlangıç)-D200-17 Devlet Karayolu-Özbulutlar Tarım Önü (Bitiş)",
+    "province": "YOZGAT",
+    "district": "SORGUN",
+    "speedLimit": 70,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 39.814191,
+      "lng": 35.137845
+    },
+    "exit": {
+      "lat": 39.813174,
+      "lng": 35.144994
+    }
+  },
+  {
+    "id": 1913,
+    "name": "Mükremin Kavşağı ( Başlangıç)-D200-17 Devlet Karayolu-Toksoy Fidancılık Önü (Bitiş)",
+    "province": "YOZGAT",
+    "district": "SORGUN",
+    "speedLimit": 110,
+    "lengthKm": 2,
+    "entry": {
+      "lat": 39.797528,
+      "lng": 35.225399
+    },
+    "exit": {
+      "lat": 39.804387,
+      "lng": 35.20883
+    }
+  },
+  {
+    "id": 1920,
+    "name": " DÜZCE AKÇAKOCA İSTİKAMETİ (BAŞLANGIÇ)-D-655 KARAYOLU- DÜZCE AKÇAKOCA İSTİKAMETİ(BİTİŞ)",
+    "province": "DÜZCE",
+    "district": "MERKEZ",
+    "speedLimit": 50,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 40.901204,
+      "lng": 31.148631
+    },
+    "exit": {
+      "lat": 40.910244,
+      "lng": 31.142752
+    }
+  },
+  {
+    "id": 1921,
+    "name": " DÜZCE AKÇAKOCA İSTİKAMETİ (BAŞLANGIÇ)-D-655 KARAYOLU- DÜZCE AKÇAKOCA İSTİKAMETİ(BİTİŞ)",
+    "province": "DÜZCE",
+    "district": "MERKEZ",
+    "speedLimit": 50,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 40.91025,
+      "lng": 31.142601
+    },
+    "exit": {
+      "lat": 40.901093,
+      "lng": 31.14859
+    }
+  },
+  {
+    "id": 1950,
+    "name": "Diyarbakır Mardin İst. (Başlangıç)-Diyarbakır Mardin Yolu- Diyarbakır Mardin İst. (Bitiş)",
+    "province": "MARDİN",
+    "district": "MERKEZ",
+    "speedLimit": 70,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 37.346848,
+      "lng": 40.671327
+    },
+    "exit": {
+      "lat": 37.344156,
+      "lng": 40.678642
+    }
+  },
+  {
+    "id": 1951,
+    "name": " Mardin Diyarbakırİst. (Başlangıç)-Diyarbakır Mardin Yolu-  Mardin Diyarbakırİst. (Bitiş)",
+    "province": "MARDİN",
+    "district": "MERKEZ",
+    "speedLimit": 70,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 37.34426,
+      "lng": 40.678735
+    },
+    "exit": {
+      "lat": 37.346955,
+      "lng": 40.671378
+    }
+  },
+  {
+    "id": 1971,
+    "name": "Cevizlibağ Haliç Ortalama Hız Tespit Giriş-D100 Karayolu Cevizlibağ-Haliç İstikameti BEYOĞLU-Cevizlibağ Haliç Ortalama Hız Tespit Çıkış",
+    "province": "İSTANBUL",
+    "district": "MERKEZ",
+    "speedLimit": 80,
+    "lengthKm": 4,
+    "entry": {
+      "lat": 41.020508,
+      "lng": 28.917902
+    },
+    "exit": {
+      "lat": 41.050065,
+      "lng": 28.948147
+    }
+  },
+  {
+    "id": 1988,
+    "name": "Formula Yolu Ortalama Hız Tespit-1 Giriş-İstanbul Park Bulvarı TUZLA-Formula Yolu Ortalama Hız Tespit-1 Çıkış",
+    "province": "İSTANBUL",
+    "district": "MERKEZ",
+    "speedLimit": 80,
+    "lengthKm": 2,
+    "entry": {
+      "lat": 40.934623,
+      "lng": 29.35783
+    },
+    "exit": {
+      "lat": 40.94244,
+      "lng": 29.374402
+    }
+  },
+  {
+    "id": 1989,
+    "name": "Formula Yolu Ortalama Hız Tespit-2 Giriş-İstanbul Park Bulvarı TUZLA-Formula Yolu Ortalama Hız Tespit-2 Çıkış",
+    "province": "İSTANBUL",
+    "district": "MERKEZ",
+    "speedLimit": 80,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 40.942282,
+      "lng": 29.372801
+    },
+    "exit": {
+      "lat": 40.934956,
+      "lng": 29.359142
+    }
+  },
+  {
+    "id": 1996,
+    "name": "Tarlabaşı Taksim Tünel Ortalama Hız Tespit Giriş-Tarlabaşı-Taksim Tünel Ortalama Hız Tespit BEYOĞLU-Tarlabaşı Taksim Tünel Ortalama Hız Tespit Çıkış",
+    "province": "İSTANBUL",
+    "district": "MERKEZ",
+    "speedLimit": 50,
+    "lengthKm": 0,
+    "entry": {
+      "lat": 41.037468,
+      "lng": 28.983892
+    },
+    "exit": {
+      "lat": 41.039553,
+      "lng": 28.98615
+    }
+  },
+  {
+    "id": 1997,
+    "name": "Taksim Tarlabaşı Tünel Ortalama Hız Tespit Giriş-Taksim-Tarlabaşı Tünel Ortalama Hız Tespit BEYOĞLU-Taksim Tarlabaşı Tünel Ortalama Hız Tespit Çıkış",
+    "province": "İSTANBUL",
+    "district": "MERKEZ",
+    "speedLimit": 50,
+    "lengthKm": 0,
+    "entry": {
+      "lat": 41.03955,
+      "lng": 28.985864
+    },
+    "exit": {
+      "lat": 41.03748,
+      "lng": 28.983704
+    }
+  },
+  {
+    "id": 2003,
+    "name": "Zara İstikameti Başlangıç-D 200 DEVLET YOLU-Zara İstikameti Bitiş",
+    "province": "SİVAS",
+    "district": "HAFİK",
+    "speedLimit": 82,
+    "lengthKm": 2,
+    "entry": {
+      "lat": 39.851055,
+      "lng": 37.382835
+    },
+    "exit": {
+      "lat": 39.856617,
+      "lng": 37.401275
+    }
+  },
+  {
+    "id": 2004,
+    "name": "Sivas İstikameti Başlangıç-D 200 DEVLET YOLU-Sivas İstikameti Bitiş",
+    "province": "SİVAS",
+    "district": "HAFİK",
+    "speedLimit": 82,
+    "lengthKm": 2,
+    "entry": {
+      "lat": 39.856741,
+      "lng": 37.401134
+    },
+    "exit": {
+      "lat": 39.85117,
+      "lng": 37.382818
+    }
+  },
+  {
+    "id": 2005,
+    "name": "Tokat kavsağı (Başlangıç)-D200/20 ANKARA YILDIZELİ-Huzur Turizm Önü (Bitiş)",
+    "province": "SİVAS",
+    "district": "YILDIZELİ",
+    "speedLimit": 82,
+    "lengthKm": 0,
+    "entry": {
+      "lat": 39.870585,
+      "lng": 36.593796
+    },
+    "exit": {
+      "lat": 39.871269,
+      "lng": 36.597273
+    }
+  },
+  {
+    "id": 2006,
+    "name": "Huzur Turizm Önü(Başlangıç)-D200/20 ANKARA YILDIZELİ-Tokat kavsağı  (Bitiş)",
+    "province": "SİVAS",
+    "district": "YILDIZELİ",
+    "speedLimit": 82,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 39.871083,
+      "lng": 36.611206
+    },
+    "exit": {
+      "lat": 39.872119,
+      "lng": 36.605289
+    }
+  },
+  {
+    "id": 2045,
+    "name": "Karaman Konya Yolu Sanayi kavşagı başlangıç-Karaman Konya istikameti-Karaman Konya Yolu Karalgazi kavşagı bitiş",
+    "province": "KARAMAN",
+    "district": "KAZIMKARABEKİR",
+    "speedLimit": 70,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 37.222041,
+      "lng": 32.970369
+    },
+    "exit": {
+      "lat": 37.22742,
+      "lng": 32.9635
+    }
+  },
+  {
+    "id": 2046,
+    "name": "Konya Karaman Yolu Golda Konutları başlangıç-Konya Karaman İstikameti-Konya Karaman Yolu Merkez Kavşak bitiş",
+    "province": "KARAMAN",
+    "district": "KAZIMKARABEKİR",
+    "speedLimit": 70,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 37.235996,
+      "lng": 32.952356
+    },
+    "exit": {
+      "lat": 37.230002,
+      "lng": 32.960037
+    }
+  },
+  {
+    "id": 2047,
+    "name": "HUZUR EVİ (Başlangıç)-D650-11-PAZAR YERİ(Bitiş)",
+    "province": "ISPARTA",
+    "district": "KEÇİBORLU",
+    "speedLimit": 70,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 37.936821,
+      "lng": 30.298266
+    },
+    "exit": {
+      "lat": 37.925366,
+      "lng": 30.300904
+    }
+  },
+  {
+    "id": 2048,
+    "name": "PAZAR YERİ(Başlangıç)-D650-11-HUZUR EVİ (Bitiş)",
+    "province": "ISPARTA",
+    "district": "KEÇİBORLU",
+    "speedLimit": 70,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 37.92538,
+      "lng": 30.301054
+    },
+    "exit": {
+      "lat": 37.93685,
+      "lng": 30.298416
+    }
+  },
+  {
+    "id": 2057,
+    "name": "GİRESUN İSTİKAMETİ GİRİŞ-GİRESUN ORDU-GİRESUN İSTİKAMETİ ÇIKIŞ",
+    "province": "GİRESUN",
+    "district": "PİRAZİZ",
+    "speedLimit": 110,
+    "lengthKm": 3,
+    "entry": {
+      "lat": 40.953002,
+      "lng": 38.130059
+    },
+    "exit": {
+      "lat": 40.945791,
+      "lng": 38.16692
+    }
+  },
+  {
+    "id": 2058,
+    "name": "ORDU İSTİKAMETİ GİRİŞ-GİRESUN ORDU-ORDU İSTİKAMETİ ÇIKIŞ",
+    "province": "GİRESUN",
+    "district": "PİRAZİZ",
+    "speedLimit": 110,
+    "lengthKm": 3,
+    "entry": {
+      "lat": 40.945935,
+      "lng": 38.166957
+    },
+    "exit": {
+      "lat": 40.953151,
+      "lng": 38.130109
+    }
+  },
+  {
+    "id": 2059,
+    "name": "D765-08 31+500km (Başlangıç)-Kırşehir - Kırıkkale İstikameti - D765-08 29+535km (Bitiş)",
+    "province": "KIRIKKALE",
+    "district": "KESKİN",
+    "speedLimit": 82,
+    "lengthKm": 2,
+    "entry": {
+      "lat": 39.646035,
+      "lng": 33.626191
+    },
+    "exit": {
+      "lat": 39.661467,
+      "lng": 33.615502
+    }
+  },
+  {
+    "id": 2060,
+    "name": "D765-08 25+500km (Başlangıç)-Kırıkkale - Kırşehir İstikameti-D765-08 27+556 (Bitiş)",
+    "province": "KIRIKKALE",
+    "district": "KESKİN",
+    "speedLimit": 110,
+    "lengthKm": 2,
+    "entry": {
+      "lat": 39.690653,
+      "lng": 33.591897
+    },
+    "exit": {
+      "lat": 39.674362,
+      "lng": 33.602806
+    }
+  },
+  {
+    "id": 2061,
+    "name": "CERİTBEY PETROL TESİSİ(Başlangıç)- D200-14 KARAYOLU-YENİ SANAYİ KAVŞAĞI(Bitiş)",
+    "province": "KIRIKKALE",
+    "district": "YAHŞİHAN",
+    "speedLimit": 82,
+    "lengthKm": 3,
+    "entry": {
+      "lat": 39.883264,
+      "lng": 33.435817
+    },
+    "exit": {
+      "lat": 39.863939,
+      "lng": 33.465117
+    }
+  },
+  {
+    "id": 2062,
+    "name": "YENİ SANAYİ KAVŞAĞICERİTBEY PETROL TESİSİ(Başlangıç)- D200-14 KARAYOLU-CERİTBEY PETROL TESİSİ(Bitiş)",
+    "province": "KIRIKKALE",
+    "district": "YAHŞİHAN",
+    "speedLimit": 82,
+    "lengthKm": 3,
+    "entry": {
+      "lat": 39.864117,
+      "lng": 33.465116
+    },
+    "exit": {
+      "lat": 39.883341,
+      "lng": 33.435946
+    }
+  },
+  {
+    "id": 2063,
+    "name": "D-200 KARAYOLU 14+021 KM (Başlangıç)-KIRIKKALE  SAMSUN Yolu-D-200 KARAYOLU 14+023 KM (Bitiş)",
+    "province": "KIRIKKALE",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 2,
+    "entry": {
+      "lat": 39.866671,
+      "lng": 33.534961
+    },
+    "exit": {
+      "lat": 39.870427,
+      "lng": 33.557888
+    }
+  },
+  {
+    "id": 2064,
+    "name": "D-200 KARAYOLU 14+021 KM (Başlangıç)-KIRIKKALE  SAMSUN Yolu-D-200 KARAYOLU 14+023 KM (Bitiş)2",
+    "province": "KIRIKKALE",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 2,
+    "entry": {
+      "lat": 39.866671,
+      "lng": 33.534961
+    },
+    "exit": {
+      "lat": 39.869757,
+      "lng": 33.554464
+    }
+  },
+  {
+    "id": 2065,
+    "name": "D-200 KARAYOLU 14+023 KM (Başlangıç)-SAMSUN KIRIKKALE  Yolu-D-200 KARAYOLU 14+022 KM (Bitiş)",
+    "province": "KIRIKKALE",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 0,
+    "entry": {
+      "lat": 39.870535,
+      "lng": 33.557858
+    },
+    "exit": {
+      "lat": 39.870144,
+      "lng": 33.554408
+    }
+  },
+  {
+    "id": 2066,
+    "name": "D-200 KARAYOLU 14+023 KM (Başlangıç)-SAMSUN KIRIKKALE  Yolu-D-200 KARAYOLU 14+022 KM (Bitiş)2",
+    "province": "KIRIKKALE",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 39.870535,
+      "lng": 33.557858
+    },
+    "exit": {
+      "lat": 39.868688,
+      "lng": 33.546564
+    }
+  },
+  {
+    "id": 2067,
+    "name": "D-200 KARAYOLU 14+023 KM (Başlangıç)2-SAMSUN KIRIKKALE  Yolu-D-200 KARAYOLU 14+022 KM (Bitiş)2",
+    "province": "KIRIKKALE",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 39.869939,
+      "lng": 33.553192
+    },
+    "exit": {
+      "lat": 39.868688,
+      "lng": 33.546564
+    }
+  },
+  {
+    "id": 2068,
+    "name": "D-765 KARAYOLU 08+001 KM (Başlanğıç)-KIRIKKALE - KIRŞEHİR-D-765 KARAYOLU 08+002 KM(Bitiş)",
+    "province": "KIRIKKALE",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 39.851873,
+      "lng": 33.483065
+    },
+    "exit": {
+      "lat": 39.841421,
+      "lng": 33.47789
+    }
+  },
+  {
+    "id": 2069,
+    "name": "D-765 KARAYOLU 08+001 KM (Başlanğıç)-KIRIKKALE - KIRŞEHİR-D-765 KARAYOLU 08+004 KM(Bitiş)",
+    "province": "KIRIKKALE",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 3,
+    "entry": {
+      "lat": 39.851873,
+      "lng": 33.483065
+    },
+    "exit": {
+      "lat": 39.828458,
+      "lng": 33.479703
+    }
+  },
+  {
+    "id": 2070,
+    "name": "D-765 KARAYOLU 08+001 KM (Başlanğıç)-KIRIKKALE - KIRŞEHİR-D-765 KARAYOLU 08+004 KM(Bitiş)2",
+    "province": "KIRIKKALE",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 3,
+    "entry": {
+      "lat": 39.851873,
+      "lng": 33.483065
+    },
+    "exit": {
+      "lat": 39.825469,
+      "lng": 33.479587
+    }
+  },
+  {
+    "id": 2071,
+    "name": "D-765 KARAYOLU 08+001 KM (Başlanğıç)-KIRIKKALE - KIRŞEHİR-D-765 KARAYOLU 08+005 KM(Bitiş)",
+    "province": "KIRIKKALE",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 4,
+    "entry": {
+      "lat": 39.851873,
+      "lng": 33.483065
+    },
+    "exit": {
+      "lat": 39.821848,
+      "lng": 33.480112
+    }
+  },
+  {
+    "id": 2072,
+    "name": "D-765 KARAYOLU 08+001 KM (Başlanğıç)-KIRIKKALE - KIRŞEHİR-D-765 KARAYOLU 08+006 KM(Bitiş)",
+    "province": "KIRIKKALE",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 5,
+    "entry": {
+      "lat": 39.851873,
+      "lng": 33.483065
+    },
+    "exit": {
+      "lat": 39.815261,
+      "lng": 33.487026
+    }
+  },
+  {
+    "id": 2073,
+    "name": "D-765 KARAYOLU 08+002 KM (Başlanğıç)-KIRIKKALE - KIRŞEHİR-D-765 KARAYOLU 08+004 KM(Bitiş)",
+    "province": "KIRIKKALE",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 2,
+    "entry": {
+      "lat": 39.841313,
+      "lng": 33.477923
+    },
+    "exit": {
+      "lat": 39.828458,
+      "lng": 33.479703
+    }
+  },
+  {
+    "id": 2074,
+    "name": "D-765 KARAYOLU 08+002 KM (Başlanğıç)-KIRIKKALE - KIRŞEHİR-D-765 KARAYOLU 08+004 KM(Bitiş)2",
+    "province": "KIRIKKALE",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 2,
+    "entry": {
+      "lat": 39.841313,
+      "lng": 33.477923
+    },
+    "exit": {
+      "lat": 39.825469,
+      "lng": 33.479587
+    }
+  },
+  {
+    "id": 2075,
+    "name": "D-765 KARAYOLU 08+002 KM (Başlanğıç)-KIRIKKALE - KIRŞEHİR-D-765 KARAYOLU 08+005 KM(Bitiş)",
+    "province": "KIRIKKALE",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 2,
+    "entry": {
+      "lat": 39.841313,
+      "lng": 33.477923
+    },
+    "exit": {
+      "lat": 39.821848,
+      "lng": 33.480112
+    }
+  },
+  {
+    "id": 2076,
+    "name": "D-765 KARAYOLU 08+002 KM (Başlanğıç)-KIRIKKALE - KIRŞEHİR-D-765 KARAYOLU 08+006 KM(Bitiş)",
+    "province": "KIRIKKALE",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 3,
+    "entry": {
+      "lat": 39.841313,
+      "lng": 33.477923
+    },
+    "exit": {
+      "lat": 39.815261,
+      "lng": 33.487026
+    }
+  },
+  {
+    "id": 2077,
+    "name": "D-765 KARAYOLU 08+004 KM (Başlanğıç)-KIRIKKALE - KIRŞEHİR-D-765 KARAYOLU 08+004 KM(Bitiş)",
+    "province": "KIRIKKALE",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 0,
+    "entry": {
+      "lat": 39.827563,
+      "lng": 33.481143
+    },
+    "exit": {
+      "lat": 39.825469,
+      "lng": 33.479587
+    }
+  },
+  {
+    "id": 2078,
+    "name": "D-765 KARAYOLU 08+004 KM (Başlanğıç)-KIRIKKALE - KIRŞEHİR-D-765 KARAYOLU 08+005 KM(Bitiş)",
+    "province": "KIRIKKALE",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 39.827563,
+      "lng": 33.481143
+    },
+    "exit": {
+      "lat": 39.821848,
+      "lng": 33.480112
+    }
+  },
+  {
+    "id": 2079,
+    "name": "D-765 KARAYOLU 08+004 KM (Başlanğıç)-KIRIKKALE - KIRŞEHİR-D-765 KARAYOLU 08+006 KM(Bitiş)",
+    "province": "KIRIKKALE",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 2,
+    "entry": {
+      "lat": 39.827563,
+      "lng": 33.481143
+    },
+    "exit": {
+      "lat": 39.815261,
+      "lng": 33.487026
+    }
+  },
+  {
+    "id": 2080,
+    "name": "D-765 KARAYOLU 08+004 KM (Başlanğıç)-KIRIKKALE - KIRŞEHİR-D-765 KARAYOLU 08+005 KM(Bitiş)",
+    "province": "KIRIKKALE",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 0,
+    "entry": {
+      "lat": 39.825461,
+      "lng": 33.479522
+    },
+    "exit": {
+      "lat": 39.821848,
+      "lng": 33.480112
+    }
+  },
+  {
+    "id": 2081,
+    "name": "D-765 KARAYOLU 08+004 KM (Başlanğıç)-KIRIKKALE - KIRŞEHİR-D-765 KARAYOLU 08+006 KM(Bitiş)",
+    "province": "KIRIKKALE",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 39.825461,
+      "lng": 33.479522
+    },
+    "exit": {
+      "lat": 39.815261,
+      "lng": 33.487026
+    }
+  },
+  {
+    "id": 2082,
+    "name": "D-765 KARAYOLU 08+005 KM (Başlanğıç)-KIRIKKALE - KIRŞEHİR-D-765 KARAYOLU 08+006 KM(Bitiş)",
+    "province": "KIRIKKALE",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 39.821805,
+      "lng": 33.480162
+    },
+    "exit": {
+      "lat": 39.815261,
+      "lng": 33.487026
+    }
+  },
+  {
+    "id": 2083,
+    "name": "D-765 KARAYOLU 08+0013 KM (Başlanğıç)-KIRŞEHİR - KIRIKKALE-D-765 KARAYOLU 08+011 KM(Bitiş)",
+    "province": "KIRIKKALE",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 39.764344,
+      "lng": 33.502851
+    },
+    "exit": {
+      "lat": 39.768236,
+      "lng": 33.488497
+    }
+  },
+  {
+    "id": 2084,
+    "name": "Bayburt-Aşkale (Başlanğıç)-D915-04/E97 Bayburt-Aşkale-Bayburt-Aşkale (Bitiş)",
+    "province": "ERZURUM",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 39.923088,
+      "lng": 40.672011
+    },
+    "exit": {
+      "lat": 39.920495,
+      "lng": 40.678304
+    }
+  },
+  {
+    "id": 2085,
+    "name": "Erzincan-Aşkale (Başlanğıç)-D915-04/E97 Bayburt-Aşkale-Erzincan-Aşkale (Bitiş)",
+    "province": "ERZURUM",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 39.915646,
+      "lng": 40.66815
+    },
+    "exit": {
+      "lat": 39.917328,
+      "lng": 40.674729
+    }
+  },
+  {
+    "id": 2086,
+    "name": "Erzurum-Aşkale (Başlanğıç)-D915-04/E97 Bayburt-Aşkale-Erzurum-Aşkale (Bitiş)",
+    "province": "ERZURUM",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 2,
+    "entry": {
+      "lat": 39.936659,
+      "lng": 40.731263
+    },
+    "exit": {
+      "lat": 39.929021,
+      "lng": 40.71545
+    }
+  },
+  {
+    "id": 2087,
+    "name": "Kars-Erzurum İstikameti (Başlanğıç)-D100 Kars-Erzincan Çevre Yolu üzeri Kuşçu-Havalimanı arası-Kars-Erzurum Havaalanı(Bitiş)",
+    "province": "ERZURUM",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 6,
+    "entry": {
+      "lat": 39.967792,
+      "lng": 41.105814
+    },
+    "exit": {
+      "lat": 39.964458,
+      "lng": 41.173091
+    }
+  },
+  {
+    "id": 2088,
+    "name": "Kars-Erzurum İstikameti (Başlanğıç)-D100 Kars-Erzincan Çevre Yolu üzeri Kuşçu-Havalimanı arası-Kars-Aşkale  İstikameti(Bitiş)",
+    "province": "ERZURUM",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 6,
+    "entry": {
+      "lat": 39.964584,
+      "lng": 41.173104
+    },
+    "exit": {
+      "lat": 39.968006,
+      "lng": 41.105839
+    }
+  },
+  {
+    "id": 2093,
+    "name": "Nenehatun sonrası Uzun Ahmet mevkii Erzurum-Ağrı(Başlanğıç)-D100/E80 Erzurum-Ağrı Devlet Karayolu-Nenehatun sonrası Uzun Ahmet mevkii Erzurum-Ağrı(Bitiş)",
+    "province": "ERZURUM",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 8,
+    "entry": {
+      "lat": 39.947289,
+      "lng": 41.39035
+    },
+    "exit": {
+      "lat": 39.968029,
+      "lng": 41.416733
+    }
+  },
+  {
+    "id": 2094,
+    "name": "Nenehatun sonrası Uzun Ahmet mevkii Ağrı-Erzurum(Başlanğıç)-D100/E80 Erzurum-Ağrı Devlet Karayolu-Nenehatun sonrası Uzun Ahmet mevkii Ağrı-Erzurum(Bitiş)",
+    "province": "ERZURUM",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 8,
+    "entry": {
+      "lat": 39.968106,
+      "lng": 41.416656
+    },
+    "exit": {
+      "lat": 39.947415,
+      "lng": 41.390445
+    }
+  },
+  {
+    "id": 2095,
+    "name": "Pasinler İlçe Girişi Erzurum-Pasinler(Başlanğıç)-D100/E80 Erzurum-Pasinler Devlet Karayolu-Pasinler İlçe Girişi Erzurum-Pasinler(Bitiş)",
+    "province": "ERZURUM",
+    "district": "MERKEZ",
+    "speedLimit": 82,
+    "lengthKm": 1,
+    "entry": {
+      "lat": 39.977392,
+      "lng": 41.648025
+    },
+    "exit": {
+      "lat": 39.977227,
+      "lng": 41.657187
+    }
+  },
+  {
+    "id": 2096,
+    "name": "Pasinler İlçe Girişi Köprüköy-Pasinler(Başlanğıç)-D100/E80 Erzurum-Pasinler Devlet Karayolu-Pasinler İlçe Girişi Köprüköy-Pasinler(Bitiş)",
+    "province": "ERZURUM",
+    "district": "MERKEZ",
+    "speedLimit": 110,
+    "lengthKm": 3,
+    "entry": {
+      "lat": 39.989009,
+      "lng": 41.731214
+    },
+    "exit": {
+      "lat": 39.979938,
+      "lng": 41.694178
+    }
+  }
+]
